@@ -244,5 +244,38 @@
       }
     ],
     "publishedAt": "2026-11-25T18:19:26.405558+00:00"
+  },
+  {
+    "id": "loft-industriel-brique-et-acier-noir-2026-12-03",
+    "titre": "Loft industriel brique et acier noir",
+    "description": "Une ambiance de bureau de stream inspirée des lofts urbains : mur en brique claire, structures fines en acier noir, bois massif patiné et cuir camel. La lumière est chaude et contrastée, avec des lignes graphiques, des étagères ouvertes et quelques objets métalliques mats. L’ensemble évoque un atelier new-yorkais sobre, texturé et légèrement brut.",
+    "image": "/images/lookbook/loft-industriel-brique-et-acier-noir-2026-12-03.webp",
+    "produits": [
+      {
+        "nom": "UPP Faux Stone Wall Panels, 3D Stacked Stone-Look Foam (9 Pack, Quartzite)",
+        "asin": "B0H9MPNHQJ",
+        "verifiedAt": "2026-12-03T09:39:10.335582+00:00",
+        "sourceUrl": "https://www.amazon.fr/dp/B0H9MPNHQJ"
+      },
+      {
+        "nom": "Black Bedroom Dresser, Tall Chests of Drawers with 7 Fabric Bins",
+        "asin": "B0DFB68C3C",
+        "verifiedAt": "2026-12-03T09:39:10.335582+00:00",
+        "sourceUrl": "https://www.amazon.fr/dp/B0DFB68C3C"
+      },
+      {
+        "nom": "Picmondoo Diamond Art Half Moon Light with Phone Holder",
+        "asin": "B0H6M91MWS",
+        "verifiedAt": "2026-12-03T09:39:10.335582+00:00",
+        "sourceUrl": "https://www.amazon.fr/dp/B0H6M91MWS"
+      },
+      {
+        "nom": "DUMOS 5-Tier Bookshelf, Modern Tall Bookcase Book Shelf Storage Organizer",
+        "asin": "B0H1G1G996",
+        "verifiedAt": "2026-12-03T09:39:10.335582+00:00",
+        "sourceUrl": "https://www.amazon.fr/dp/B0H1G1G996"
+      }
+    ],
+    "publishedAt": "2026-12-03T09:39:10.335582+00:00"
   }
 ]
