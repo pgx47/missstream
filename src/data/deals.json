@@ -70,6 +70,16 @@
     "avis": 168
   },
   {
+    "asin": "B0D81KDVJQ",
+    "nom": "Shure SM4 XLR Studio Condenser Microphone Kit for Recording",
+    "categorie": "Micros",
+    "badge": "Promo en cours",
+    "note": null,
+    "image": "/images/deals/products/B0D81KDVJQ.webp",
+    "stars": 4.7,
+    "avis": 235
+  },
+  {
     "asin": "B0DHVFT8MW",
     "nom": "Wireless Gaming Headset, 7.1 Surround Sound, 2.4GHz USB Gaming Headphones with Bluetooth 5.4, 100H Battery, EN",
     "categorie": "Casques",
@@ -77,7 +87,7 @@
     "note": null,
     "image": "/images/deals/products/B0DHVFT8MW.webp",
     "stars": 4.4,
-    "avis": 3134
+    "avis": 3160
   },
   {
     "asin": "B0D9V94H1Z",
@@ -87,7 +97,7 @@
     "note": null,
     "image": "/images/deals/products/B0D9V94H1Z.webp",
     "stars": 4.3,
-    "avis": 4114
+    "avis": 4125
   },
   {
     "asin": "B0F94Y5LXJ",
@@ -107,7 +117,7 @@
     "note": null,
     "image": "/images/deals/products/B0D44VDMBQ.webp",
     "stars": 4.3,
-    "avis": 1352
+    "avis": 1355
   },
   {
     "asin": "B0F9P16LDK",
@@ -188,15 +198,5 @@
     "image": "/images/deals/products/B0BCFKG49M.webp",
     "stars": 4.3,
     "avis": 7726
-  },
-  {
-    "asin": "B0HJGXQ9K9",
-    "nom": "Chaise gaming ergonomique rose",
-    "categorie": "Chaises",
-    "badge": "Confort + déco",
-    "note": "Dossier haut, coussins, finition rose poudré.",
-    "image": "/images/deals/products/B0HJGXQ9K9.webp",
-    "stars": 4.8,
-    "avis": 38
   }
 ]
