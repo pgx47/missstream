@@ -80,6 +80,16 @@
     "avis": 235
   },
   {
+    "asin": "B0CTJ7PVN1",
+    "nom": "Shure MV7 — micro dynamique blanc",
+    "categorie": "Micros",
+    "badge": "Promo en cours",
+    "note": "USB + XLR, le choix long terme.",
+    "image": "/images/deals/products/B0CTJ7PVN1.webp",
+    "stars": 4.7,
+    "avis": 1206
+  },
+  {
     "asin": "B0DHVFT8MW",
     "nom": "Wireless Gaming Headset, 7.1 Surround Sound, 2.4GHz USB Gaming Headphones with Bluetooth 5.4, 100H Battery, EN",
     "categorie": "Casques",
@@ -97,7 +107,7 @@
     "note": null,
     "image": "/images/deals/products/B0D9V94H1Z.webp",
     "stars": 4.3,
-    "avis": 4125
+    "avis": 4131
   },
   {
     "asin": "B0F94Y5LXJ",
@@ -117,7 +127,7 @@
     "note": null,
     "image": "/images/deals/products/B0D44VDMBQ.webp",
     "stars": 4.3,
-    "avis": 1355
+    "avis": 1360
   },
   {
     "asin": "B0F9P16LDK",
@@ -127,7 +137,7 @@
     "note": null,
     "image": "/images/deals/products/B0F9P16LDK.webp",
     "stars": 4.3,
-    "avis": 1352
+    "avis": 1360
   },
   {
     "asin": "B0BMFQP2ZZ",
@@ -148,16 +158,6 @@
     "image": "/images/deals/products/B0DG9X4WHW.webp",
     "stars": 4.6,
     "avis": 824
-  },
-  {
-    "asin": "B0CTJ7PVN1",
-    "nom": "Shure MV7 — micro dynamique blanc",
-    "categorie": "Micros",
-    "badge": "Bien noté",
-    "note": "USB + XLR, le choix long terme.",
-    "image": "/images/deals/products/B0CTJ7PVN1.webp",
-    "stars": 4.6,
-    "avis": 1198
   },
   {
     "asin": "B0CMTQPWQ8",
