@@ -1,4 +1,357 @@
 {
-  "cursor": 0,
-  "products": {}
+  "cursor": 40,
+  "products": {
+    "B0002E4Z8M": {
+      "status": "available",
+      "nom": "Shure SM7B Dynamic Vocal Microphone for Podcasting & Streaming",
+      "stars": 4.8,
+      "avis": 12274,
+      "price": 342.02,
+      "checkedAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B000K24ZD6": {
+      "status": "unknown",
+      "lastAttemptAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptStatus": "unknown"
+    },
+    "B0011UB9CQ": {
+      "status": "available",
+      "nom": "beyerdynamic DT 990 Pro (250 Ohm), Open-Back Studio Headphones, Black",
+      "stars": 4.6,
+      "avis": 20300,
+      "checkedAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B001R1RXUG": {
+      "status": "available",
+      "nom": "Honeywell TurboForce Air Circulator, Small Tabletop Fan, Quiet Personal Fan for Home or Office, 3 Speeds, 90 Degree Pivoting Head, Black, HT900",
+      "stars": 4.6,
+      "avis": 161252,
+      "price": 17.88,
+      "checkedAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B002LZUE76": {
+      "status": "available",
+      "nom": "Himalayan Glow Salt Lamp with Touch Dimmer Switch, 5-7 lbs, Natural Pink Crystal, Wooden Base, Room Decor, Home Decor, Relaxation, Ambiance, Gift, Wellness",
+      "stars": 4.4,
+      "avis": 28001,
+      "price": 27.78,
+      "checkedAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B006A2Q81M": {
+      "status": "unknown",
+      "lastAttemptAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptStatus": "unknown"
+    },
+    "B00A757S76": {
+      "status": "available",
+      "nom": "WoneNice Desk Clock, Retro Digital Flip Down Clock, Black",
+      "stars": 4.2,
+      "avis": 1457,
+      "price": 44.48,
+      "checkedAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B00SAYCXWG": {
+      "status": "available",
+      "nom": "HyperX Cloud II Wired Gaming Headset for PC, PS5, PS4, Xbox Series",
+      "stars": 4.5,
+      "avis": 69432,
+      "price": 69.52,
+      "checkedAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B00WS9XSSC": {
+      "status": "available",
+      "nom": "NEEWER Photography Light Stand, 7 Feet / 210cm Aluminum Alloy  (2 Pieces)",
+      "stars": 4.6,
+      "avis": 1428,
+      "price": 37.54,
+      "checkedAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B017MVUAHM": {
+      "status": "available",
+      "nom": "Yamaha Steinberg UR22MKII 2-Channel USB Interface",
+      "stars": 4.6,
+      "avis": 1122,
+      "checkedAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B01LWT42J3": {
+      "status": "available",
+      "nom": "DisplayGifts Challenge Coin Display Stand 4 Row Wooden Holder Rack Display Case Holds 28 Coins Walnut Finish",
+      "stars": 4.7,
+      "avis": 3945,
+      "price": 15.95,
+      "checkedAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B075WCXSJC": {
+      "status": "available",
+      "nom": "Levitating Moon Lamp.Floating and Spinning in Air Freely with Luxury Wooden Base and 3D Printing LED Moon Light Colors,for Unique Gifts,Room Decor,Night Light,Office Desk Tech Toys -6 Inch",
+      "stars": 4,
+      "avis": 1473,
+      "price": 59.83,
+      "checkedAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B07B43WPVK": {
+      "status": "available",
+      "nom": "Sony Alpha a7 III Full-Frame Mirrorless Camera Body Black",
+      "stars": 4.6,
+      "avis": 1468,
+      "checkedAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B07CMS5Q6N": {
+      "status": "available",
+      "nom": "Logitech G305 LIGHTSPEED Wireless Gaming Mouse, Hero 12K Sensor - White",
+      "stars": 4.6,
+      "avis": 11183,
+      "price": 26.99,
+      "checkedAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B07CR2JYPH": {
+      "status": "unknown",
+      "lastAttemptAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptStatus": "unknown"
+    },
+    "B07D3GK8JK": {
+      "status": "available",
+      "nom": "7 Inch Himalayan Salt Lamp with Dimmer Cord - Night Light Natural Crystal Rock Classic Wood Base Authentic from Pakistan",
+      "stars": 4.7,
+      "avis": 6733,
+      "price": 27.76,
+      "checkedAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B07DYRS1WH": {
+      "status": "available",
+      "nom": "Elgato Stream Deck Mini, 6 Customizable LCD Macro Keys",
+      "stars": 4.7,
+      "avis": 8025,
+      "checkedAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B07F8J8QH6": {
+      "status": "available",
+      "nom": "Nathan James Theo 5-Shelf Wood Modern Bookcase, Open Wall Mount Ladder Bookshelf with Industrial Metal Frame, Light Brown Oak/White",
+      "stars": 4.7,
+      "avis": 6693,
+      "price": 122.99,
+      "checkedAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B07FHDCJ55": {
+      "status": "available",
+      "nom": "Victrola Willow - Retro Wood Bluetooth Radio, AM/FM - Walnut",
+      "stars": 4.4,
+      "avis": 7535,
+      "price": 59.99,
+      "checkedAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B07GDQHLSR": {
+      "status": "available",
+      "nom": "60s Cable Retro Rotary Landline Desk Phone, Red",
+      "stars": 4.4,
+      "avis": 190,
+      "price": 64.79,
+      "checkedAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B07HHXWN3C": {
+      "status": "unknown",
+      "lastAttemptAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptStatus": "unknown"
+    },
+    "B07JK99MB1": {
+      "status": "available",
+      "nom": "12 Pack Fake Vines for Room Decor Artificial Ivy Garland with Clip Green Flowers Hanging Plants Faux Greenery Leaves Christmas Decorations Aesthetic Bedroom Wall Decor Wedding Party Garden Outdoor",
+      "stars": 4.4,
+      "avis": 9258,
+      "price": 4.57,
+      "checkedAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B07JKNG4NV": {
+      "status": "available",
+      "nom": "TC-Helicon GoXLR Revolutionary Online Broadcaster Platform with 4-Channel Mixer, Motorized Faders, Sound Board and Vocal Effects, Officially Supported on Windows",
+      "stars": 4.6,
+      "avis": 4828,
+      "price": 324.4,
+      "checkedAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B07L755X9G": {
+      "status": "available",
+      "nom": "Elgato Key Light, Professional 2800 Lumens Studio Light",
+      "stars": 4.5,
+      "avis": 4350,
+      "price": 144.58,
+      "checkedAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B07MGDRBBF": {
+      "status": "available",
+      "nom": "GLORIOUS Model O Gaming Mouse (Matte White)",
+      "stars": 4.6,
+      "avis": 32892,
+      "checkedAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B07MKT2BNB": {
+      "status": "available",
+      "nom": "LG 27UL650-W Monitor 27\" 4K UHD (3840 x 2160) IPS Display, VESA DisplayHDR 400, sRGB 99% Color Gamut, Radeon FreeSync, 3-Side Virtually Borderless Display- White",
+      "stars": 4.5,
+      "avis": 1257,
+      "price": 398.54,
+      "checkedAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B07MV3P7M8": {
+      "status": "available",
+      "nom": "Sony Alpha a6400 Mirrorless Camera & 16-50mm Lens (OLD VERSION)",
+      "stars": 4.5,
+      "avis": 1073,
+      "price": 824.9,
+      "checkedAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B07P13RT14": {
+      "status": "unknown",
+      "lastAttemptAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptStatus": "unknown"
+    },
+    "B07RL8H55Z": {
+      "status": "available",
+      "nom": "Elgato Stream Deck XL Advanced Studio Controller, 32 Keys",
+      "stars": 4.8,
+      "avis": 8656,
+      "checkedAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B07RX8Y61W": {
+      "status": "available",
+      "nom": "Victrola Redding - Bluetooth Jukebox Speaker with Lightshow - Silver",
+      "stars": 4.6,
+      "avis": 1594,
+      "price": 95.99,
+      "checkedAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B07SN3Y7LZ": {
+      "status": "available",
+      "nom": "Flameless Candles with 6H Timer Battery Operated",
+      "stars": 4.6,
+      "avis": 1094,
+      "price": 20.38,
+      "checkedAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B07T5SY43L": {
+      "status": "available",
+      "nom": "HUANUO FlowLift™ Dual Monitor Stand, Fully Adjustable Gaming Monitor Desk Mount for 13–32″ Computer Screens, Full Motion VESA 75x75/100x100 with C-Clamp & Grommet Base, Each Arm Holds 4.4 to 19.8 lbs",
+      "stars": 4.6,
+      "avis": 35140,
+      "checkedAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B07W4DHXC8": {
+      "status": "unknown",
+      "lastAttemptAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptStatus": "unknown"
+    },
+    "B07W5JKKFJ": {
+      "status": "available",
+      "nom": "Logitech Brio 500 Full HD Webcam with Auto Light Correction, show Mode, Dual Noise Reduction Mics, Webcam Privacy Cover, Works with Microsoft Teams, Google Meet, Zoom, USB-C Cable, Streaming -Graphite",
+      "stars": 4.5,
+      "avis": 1780,
+      "price": 129.99,
+      "checkedAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B07W6FQ658": {
+      "status": "unknown",
+      "lastAttemptAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptStatus": "unknown"
+    },
+    "B07YFGWG8G": {
+      "status": "available",
+      "nom": "Steinberg UR22C USB 3.0 Studio Bundle with with Cubase AI and Cubasis LE",
+      "stars": 4.6,
+      "avis": 40,
+      "price": 399.95,
+      "checkedAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B07YWWYK86": {
+      "status": "unknown",
+      "lastAttemptAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptStatus": "unknown"
+    },
+    "B07Z8CNCLN": {
+      "status": "available",
+      "nom": "Philips Hue Go Smart Portable Table Lamp, 1-Pack, White",
+      "stars": 4.6,
+      "avis": 3449,
+      "checkedAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B0811XB8VB": {
+      "status": "available",
+      "nom": "Divoom Ditoo Retro Pixel Art 15W Bluetooth Speaker,Cute Speaker with Alarm, White Noise & Mini Games,Iconic Desk Setup Speaker with 16X16 LED App Controlled Front Screen,Gifts for Anyone (Green)",
+      "stars": 4.7,
+      "avis": 10950,
+      "price": 79.99,
+      "checkedAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B083ZCR7N8": {
+      "status": "available",
+      "nom": "VASAGLE Bookcase Bookshelf, Tempered Glass Bookshelves, Steel Frame",
+      "stars": 4.5,
+      "avis": 2919,
+      "price": 35.85,
+      "checkedAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptAt": "2026-12-07T13:55:47.080718+00:00",
+      "lastAttemptStatus": "available"
+    }
+  }
 }

@@ -51,7 +51,10 @@
     "dupe": {
       "nom": "Elgato Stream Deck Mini",
       "prix": "79 €",
-      "asin": "B07DYRS1WH"
+      "asin": "B07DYRS1WH",
+      "productStatus": "available",
+      "stars": 4.7,
+      "avis": 8025
     },
     "gain": "170 €"
   },
@@ -60,7 +63,10 @@
     "original": {
       "nom": "Elgato Key Light Mini",
       "prix": "99 €",
-      "asin": "B07L755X9G"
+      "asin": "B07L755X9G",
+      "productStatus": "available",
+      "stars": 4.5,
+      "avis": 4350
     },
     "dupe": {
       "nom": "Logitech Litra Glow",
@@ -68,5 +74,24 @@
       "asin": "B0D2XMLRL3"
     },
     "gain": "40 €"
+  },
+  {
+    "titre": "Logitech Brio 4K Ultra HD Webcam / Logitech C920x HD Pro PC Webcam with Microphone, Full HD 1080p/30",
+    "publishedAt": "2026-12-07T13:57:43.080114+00:00",
+    "original": {
+      "nom": "Logitech Brio 4K Ultra HD Webcam",
+      "asin": "B09DTHZS6B",
+      "verifiedAt": "2026-12-07T13:57:43.080114+00:00",
+      "sourceUrl": "https://www.amazon.fr/dp/B09DTHZS6B",
+      "prix": "139.02 €"
+    },
+    "dupe": {
+      "nom": "Logitech C920x HD Pro PC Webcam with Microphone, Full HD 1080p/30fps Video ECOLOGO Carbon Neutral Certified by SCS Global Services ECOLOGO",
+      "asin": "B085TFF7M1",
+      "verifiedAt": "2026-12-07T13:57:43.080114+00:00",
+      "sourceUrl": "https://www.amazon.fr/dp/B085TFF7M1",
+      "prix": "72.19 €"
+    },
+    "gain": "66.83 €"
   }
 ]

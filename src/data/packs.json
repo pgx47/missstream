@@ -35,7 +35,10 @@
       },
       {
         "nom": "Elgato Key Light Mini",
-        "asin": "B07L755X9G"
+        "asin": "B07L755X9G",
+        "productStatus": "available",
+        "stars": 4.5,
+        "avis": 4350
       },
       {
         "nom": "Fifine AM8 — micro USB/XLR blanc",

@@ -50,7 +50,10 @@
     "asin": "B07SN3Y7LZ",
     "cat": "kawaii",
     "prix": "≈ 18 €",
-    "desc": "La lueur chaude sans risque, effet hygge."
+    "desc": "La lueur chaude sans risque, effet hygge.",
+    "productStatus": "available",
+    "stars": 4.6,
+    "avis": 1094
   },
   {
     "nom": "Néon chauve-souris / mural",
@@ -255,14 +258,20 @@
     "asin": "B07D3GK8JK",
     "cat": "lumieres",
     "prix": "≈ 25 €",
-    "desc": ""
+    "desc": "",
+    "productStatus": "available",
+    "stars": 4.7,
+    "avis": 6733
   },
   {
     "nom": "Himalayan Glow Salt Lamp with Touch Dimmer Switch, 5-7 lbs, ",
     "asin": "B002LZUE76",
     "cat": "lumieres",
     "prix": "≈ 25 €",
-    "desc": ""
+    "desc": "",
+    "productStatus": "available",
+    "stars": 4.4,
+    "avis": 28001
   },
   {
     "nom": "EDIER Jellyfish Lamp, 11 Inch Jellyfish Aquarium with Color ",
@@ -304,14 +313,20 @@
     "asin": "B075WCXSJC",
     "cat": "lumieres",
     "prix": "≈ 25 €",
-    "desc": ""
+    "desc": "",
+    "productStatus": "available",
+    "stars": 4,
+    "avis": 1473
   },
   {
     "nom": "12 Pack Fake Vines for Room Decor Artificial Ivy Garland wit",
     "asin": "B07JK99MB1",
     "cat": "kawaii",
     "prix": "≈ 15 €",
-    "desc": ""
+    "desc": "",
+    "productStatus": "available",
+    "stars": 4.4,
+    "avis": 9258
   },
   {
     "nom": "Fake Hanging Plants 2pcs Artificial Hanging Plant for Indoor",
@@ -528,7 +543,10 @@
     "asin": "B07GDQHLSR",
     "cat": "gadgets-y2k",
     "prix": "≈ 45 €",
-    "desc": ""
+    "desc": "",
+    "productStatus": "available",
+    "stars": 4.4,
+    "avis": 190
   },
   {
     "nom": "Divoom Pixoo - Pixel Art Digital Picture Frame with 16x16 LE",
@@ -570,14 +588,20 @@
     "asin": "B07FHDCJ55",
     "cat": "gadgets-y2k",
     "prix": "≈ 45 €",
-    "desc": ""
+    "desc": "",
+    "productStatus": "available",
+    "stars": 4.4,
+    "avis": 7535
   },
   {
     "nom": "WoneNice Desk Clock, Retro Digital Flip Down Clock, Black",
     "asin": "B00A757S76",
     "cat": "gadgets-y2k",
     "prix": "≈ 45 €",
-    "desc": ""
+    "desc": "",
+    "productStatus": "available",
+    "stars": 4.2,
+    "avis": 1457
   },
   {
     "nom": "FOSA Flip Desk Clock, Black",
@@ -612,7 +636,10 @@
     "asin": "B0811XB8VB",
     "cat": "gadgets-y2k",
     "prix": "≈ 45 €",
-    "desc": ""
+    "desc": "",
+    "productStatus": "available",
+    "stars": 4.7,
+    "avis": 10950
   },
   {
     "nom": "Wireless Retro Gaming Console Stick with 20000+ Classic Game",
@@ -640,7 +667,10 @@
     "asin": "B07RX8Y61W",
     "cat": "gadgets-y2k",
     "prix": "≈ 45 €",
-    "desc": ""
+    "desc": "",
+    "productStatus": "available",
+    "stars": 4.6,
+    "avis": 1594
   },
   {
     "nom": "CD Player with Bluetooth Speakers, App Control, Magnetic Dis",
@@ -696,7 +726,10 @@
     "asin": "B07F8J8QH6",
     "cat": "rangement",
     "prix": "≈ 20 €",
-    "desc": ""
+    "desc": "",
+    "productStatus": "available",
+    "stars": 4.7,
+    "avis": 6693
   },
   {
     "nom": "Wood Desk Organizers and Accessories with File Holder & Cata",
@@ -766,7 +799,10 @@
     "asin": "B07T5SY43L",
     "cat": "rangement",
     "prix": "≈ 20 €",
-    "desc": ""
+    "desc": "",
+    "productStatus": "available",
+    "stars": 4.6,
+    "avis": 35140
   },
   {
     "nom": "PUERSI Helmet Holder Wall Mount - 180° Rotation Motorcycle H",
@@ -787,7 +823,10 @@
     "asin": "B01LWT42J3",
     "cat": "rangement",
     "prix": "≈ 20 €",
-    "desc": ""
+    "desc": "",
+    "productStatus": "available",
+    "stars": 4.7,
+    "avis": 3945
   },
   {
     "nom": "Challenge Coin Holder Display Case 4 Row Solid Wood Military",
@@ -809,5 +848,49 @@
     "cat": "rangement",
     "prix": "≈ 20 €",
     "desc": ""
+  },
+  {
+    "nom": "Bedside Table Lamp for Bedroom - Dimmable Touch, USB A+C, AC Outlet",
+    "asin": "B0BZXNSW5K",
+    "verifiedAt": "2026-12-07T13:57:43.080114+00:00",
+    "sourceUrl": "https://www.amazon.fr/dp/B0BZXNSW5K",
+    "cat": "lumieres",
+    "desc": "Bois chaud et lumière douce pour un coin stream minimaliste.",
+    "prix": "19.99 €",
+    "image": "/images/products/B0BZXNSW5K.webp",
+    "publishedAt": "2026-12-07T13:57:43.080114+00:00"
+  },
+  {
+    "nom": "Civaner Kawaii Bunny Removeable Stuffed Plush Pillow, Cherry Room Decor",
+    "asin": "B09JRZC2FY",
+    "verifiedAt": "2026-12-07T13:57:43.080114+00:00",
+    "sourceUrl": "https://www.amazon.fr/dp/B09JRZC2FY",
+    "cat": "kawaii",
+    "desc": "Petite touche moelleuse et pastel sur le bureau.",
+    "prix": "20.99 €",
+    "image": "/images/products/B09JRZC2FY.webp",
+    "publishedAt": "2026-12-07T13:57:43.080114+00:00"
+  },
+  {
+    "nom": "80PCS Cable Ties Reusable 6 Candy Colors Cord Ties for Electronic in 3 Size",
+    "asin": "B0CN6HGXJ3",
+    "verifiedAt": "2026-12-07T13:57:43.080114+00:00",
+    "sourceUrl": "https://www.amazon.fr/dp/B0CN6HGXJ3",
+    "cat": "rangement",
+    "desc": "Range les câbles avec une finition douce et discrète.",
+    "prix": "8.33 €",
+    "image": "/images/products/B0CN6HGXJ3.webp",
+    "publishedAt": "2026-12-07T13:57:43.080114+00:00"
+  },
+  {
+    "nom": "QFX Portable Bluetooth Cassette Tape Player Recorder, RETRO-1980",
+    "asin": "B0GQVBL5LR",
+    "verifiedAt": "2026-12-07T13:57:43.080114+00:00",
+    "sourceUrl": "https://www.amazon.fr/dp/B0GQVBL5LR",
+    "cat": "gadgets-y2k",
+    "desc": "Allure Y2K transparente pour une déco tech nostalgique.",
+    "prix": "35.99 €",
+    "image": "/images/products/B0GQVBL5LR.webp",
+    "publishedAt": "2026-12-07T13:57:43.080114+00:00"
   }
 ]

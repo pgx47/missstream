@@ -12,12 +12,14 @@
       {
         "cat": "Audio",
         "nom": "Shure SM7B",
-        "avis": "Le graal du micro stream, mais exige un bras robuste et une interface audio.",
+        "avis": 12274,
         "dupe": {
           "nom": "Fifine AM8 blanc",
           "asin": "B0C74G9RLH"
         },
-        "asin": "B0002E4Z8M"
+        "asin": "B0002E4Z8M",
+        "productStatus": "available",
+        "stars": 4.8
       },
       {
         "cat": "Périphériques",
@@ -25,7 +27,10 @@
         "avis": "La souris pro par défaut : ultra légère, zéro latence.",
         "dupe": {
           "nom": "Logitech G305 blanc",
-          "asin": "B07CMS5Q6N"
+          "asin": "B07CMS5Q6N",
+          "productStatus": "available",
+          "stars": 4.6,
+          "avis": 11183
         },
         "asin": "B09NBWL8J5"
       },
@@ -42,12 +47,14 @@
       {
         "cat": "Audio",
         "nom": "Beyerdynamic DT 990 Pro",
-        "avis": "Casque ouvert très précis, parfait en FPS.",
+        "avis": 20300,
         "dupe": {
           "nom": "Logitech G335 blanc",
           "asin": "B08KKBSDTY"
         },
-        "asin": "B0011UB9CQ"
+        "asin": "B0011UB9CQ",
+        "productStatus": "available",
+        "stars": 4.6
       },
       {
         "cat": "Périphériques",
@@ -87,7 +94,10 @@
         "avis": "Caméra hybride, le rendu cinéma du stream.",
         "dupe": {
           "nom": "Logitech Brio 500",
-          "asin": "B07W5JKKFJ"
+          "asin": "B07W5JKKFJ",
+          "productStatus": "available",
+          "stars": 4.5,
+          "avis": 1780
         },
         "asin": "B0FLSPG85G"
       },
@@ -144,8 +154,10 @@
       {
         "cat": "Audio",
         "nom": "HyperX Cloud II",
-        "avis": "Un classique indestructible, idéal en vocal.",
-        "asin": "B00SAYCXWG"
+        "avis": 69432,
+        "asin": "B00SAYCXWG",
+        "productStatus": "available",
+        "stars": 4.5
       }
     ],
     "image": "/images/streamers/kameto.webp",
@@ -185,8 +197,10 @@
       {
         "cat": "Audio",
         "nom": "HyperX Cloud II",
-        "avis": "Le casque des majors, confort marathon.",
-        "asin": "B00SAYCXWG"
+        "avis": 69432,
+        "asin": "B00SAYCXWG",
+        "productStatus": "available",
+        "stars": 4.5
       }
     ],
     "description_longue": "ZywOo joue au plus haut niveau mondial de CS2 : chaque milliseconde compte. Son setup est un concentré de performance pure — souris légère, écran 360Hz, clavier à réponse instantanée. L'esthétique passe au second plan, mais plusieurs pièces existent en édition blanche qui s'intègrent très bien dans un setup pastel.",
@@ -218,8 +232,10 @@
       {
         "cat": "PC & Image",
         "nom": "Sony A7III",
-        "avis": "Le rendu cinématique de ses caméras.",
-        "asin": "B07B43WPVK"
+        "avis": 1468,
+        "asin": "B07B43WPVK",
+        "productStatus": "available",
+        "stars": 4.6
       },
       {
         "cat": "Éclairage",
@@ -245,14 +261,18 @@
       {
         "cat": "Audio",
         "nom": "Shure SM7B",
-        "avis": "Le son radio de ses longues soirées.",
-        "asin": "B0002E4Z8M"
+        "avis": 12274,
+        "asin": "B0002E4Z8M",
+        "productStatus": "available",
+        "stars": 4.8
       },
       {
         "cat": "Éclairage",
         "nom": "Elgato Ring Light",
-        "avis": "L'anneau signature pour les visages.",
-        "asin": "B07L755X9G"
+        "avis": 4350,
+        "asin": "B07L755X9G",
+        "productStatus": "available",
+        "stars": 4.5
       },
       {
         "cat": "Périphériques",
@@ -263,8 +283,10 @@
       {
         "cat": "PC & Image",
         "nom": "Sony Alpha 6400",
-        "avis": "Le look caméra des gros streams.",
-        "asin": "B07MV3P7M8"
+        "avis": 1073,
+        "asin": "B07MV3P7M8",
+        "productStatus": "available",
+        "stars": 4.5
       }
     ],
     "description_longue": "Maghla incarne l'esthétique cozy : ambiance tamisée, matériel blanc et rose, décor soigné visible en caméra. Son setup prouve qu'on peut allier qualité pro et univers visuel féminin — exactement l'esprit Miss Stream.",
@@ -284,8 +306,10 @@
       {
         "cat": "Audio",
         "nom": "Shure SM7B",
-        "avis": "Standard des streameuses pro.",
-        "asin": "B0002E4Z8M"
+        "avis": 12274,
+        "asin": "B0002E4Z8M",
+        "productStatus": "available",
+        "stars": 4.8
       },
       {
         "cat": "Périphériques",
@@ -303,7 +327,9 @@
         "cat": "Éclairage",
         "nom": "Elgato Key Light Mini",
         "asin": "B07L755X9G",
-        "avis": "Petit mais costaud."
+        "avis": 4350,
+        "productStatus": "available",
+        "stars": 4.5
       }
     ],
     "description_longue": "Baghera Jones garde un setup épuré et efficace pour le Just Chatting : micro broadcast, webcam nette, éclairage discret. Une référence parfaite pour commencer sans exploser son budget.",
@@ -324,20 +350,26 @@
       {
         "cat": "Audio",
         "nom": "Shure SM7B",
-        "avis": "Micro très prisé pour sa chaleur et son rejet hors axe, même s’il demande un bon préampli pour briller.",
-        "asin": "B0002E4Z8M"
+        "avis": 12274,
+        "asin": "B0002E4Z8M",
+        "productStatus": "available",
+        "stars": 4.8
       },
       {
         "cat": "Audio",
         "nom": "GoXLR",
-        "avis": "Table de mixage pratique pour gérer voix, jeu et alertes, mais son logiciel peut parfois être capricieux.",
-        "asin": "B07JKNG4NV"
+        "avis": 4828,
+        "asin": "B07JKNG4NV",
+        "productStatus": "available",
+        "stars": 4.6
       },
       {
         "cat": "Périphériques",
         "nom": "Elgato Stream Deck XL",
-        "avis": "Outil indispensable pour lancer scènes et alertes d’un geste, à condition d’aimer configurer ses raccourcis.",
-        "asin": "B07RL8H55Z"
+        "avis": 8656,
+        "asin": "B07RL8H55Z",
+        "productStatus": "available",
+        "stars": 4.8
       },
       {
         "cat": "PC & Image",
@@ -410,8 +442,10 @@
       {
         "cat": "Audio",
         "nom": "Shure SM7B",
-        "avis": "Un son chaud et très bien isolé qui pardonne une pièce imparfaite, mais il demande un bon préampli et oblige à rester près du micro.",
-        "asin": "B0002E4Z8M"
+        "avis": 12274,
+        "asin": "B0002E4Z8M",
+        "productStatus": "available",
+        "stars": 4.8
       },
       {
         "cat": "Périphériques",
@@ -454,8 +488,10 @@
       {
         "cat": "Audio",
         "nom": "Shure SM7B",
-        "avis": "Un micro très propre et chaleureux, mais il exige une bonne interface et un réglage soigné pour ne pas étouffer la voix.",
-        "asin": "B0002E4Z8M"
+        "avis": 12274,
+        "asin": "B0002E4Z8M",
+        "productStatus": "available",
+        "stars": 4.8
       },
       {
         "cat": "Périphériques",
