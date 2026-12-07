@@ -51,19 +51,31 @@ class WeeklyTests(unittest.TestCase):
         self.assertEqual(updated[115]['prix'],'21.00 €')
 
     def test_dupe_rejects_invented_or_reversed_savings(self):
-        proposal={'titre':'Claim','originalQuery':'o','dupeQuery':'d'}
-        with patch.object(weekly,'ask',return_value=proposal),patch.object(weekly,'search',side_effect=[[HITS[0]],[HITS[1]]]):
-            with self.assertRaises(ValueError): weekly.alternatives([],NOW)
-
-    def test_dupe_failure_reason_is_publishable(self):
-        proposal={'titre':'Claim','originalQuery':'o','dupeQuery':'d'}
-        with patch.object(weekly,'ask',return_value=proposal),patch.object(weekly,'search',side_effect=[[HITS[0]],[HITS[1]]]):
-            with self.assertRaises(weekly.ContentError) as ctx:
-                weekly.alternatives([],NOW)
+        proposal={'titre':'Claim','original':{'nom':'Original Model X','query':'o'},'dupe':{'nom':'Dupe Model Y','query':'d'}}
+        hits=[[{'asin':'B000000001','name':'Original Model X','price':21,'image':'https://example.test/o.png'}],
+              [{'asin':'B000000002','name':'Dupe Model Y','price':22,'image':'https://example.test/d.png'}]]
+        with patch.object(weekly,'ask',return_value=proposal) as ask, patch.object(weekly,'search',side_effect=hits*2):
+            with self.assertRaises(weekly.ContentError) as ctx: weekly.alternatives([],NOW)
+        self.assertEqual(ask.call_count,2)
         self.assertTrue(ctx.exception.safe)
         self.assertIn('Prix observés incompatibles',str(ctx.exception))
-        self.assertIn(HITS[0]['asin'],str(ctx.exception))
-        self.assertIn(HITS[1]['asin'],str(ctx.exception))
+        self.assertIn('B000000001',str(ctx.exception))
+        self.assertIn('B000000002',str(ctx.exception))
+
+    def test_dupe_ignores_accessories_and_publishes_lower_price(self):
+        proposal={'titre':'Claim','original':{'nom':'Original Model X','query':'o'},'dupe':{'nom':'Dupe Model Y','query':'d'}}
+        hits=[[{'asin':'B000000009','name':'Support pour Original Model X','price':9,'image':'https://example.test/a.png'},
+               {'asin':'B000000001','name':'Original Model X – Noir','price':200,'image':'https://example.test/o.png'}],
+              [{'asin':'B000000002','name':'Dupe Model Y Pas Cher','price':80,'image':'https://example.test/d.png'}]]
+        with patch.object(weekly,'ask',return_value=proposal),patch.object(weekly,'search',side_effect=hits), \
+             patch.object(weekly,'product_image',return_value='/p.webp'):
+            updated=weekly.alternatives([],NOW)
+        self.assertEqual(len(updated),1)
+        self.assertEqual(updated[0]['original']['asin'],'B000000001')
+        self.assertEqual(updated[0]['dupe']['asin'],'B000000002')
+        self.assertEqual(updated[0]['original']['prix'],'200.00 €')
+        self.assertEqual(updated[0]['dupe']['prix'],'80.00 €')
+        self.assertEqual(updated[0]['gain'],'120.00 €')
 
     def test_pack_identity_and_content_are_not_regenerated(self):
         packs=[{'id':'studio','budget':'900 €','items':[{'asin':HITS[0]['asin'],'nom':'Original'}]}]

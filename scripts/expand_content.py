@@ -176,26 +176,84 @@ def decor(existing, now):
 def alternatives(existing, now):
     if already_published(existing,now):
         return existing
-    proposal = ask('Propose UNE comparaison de deux équipements de streaming de même fonction, '+
-        'premium et abordable, sans prétendre à des performances identiques. Évite '+
-        json.dumps([x['titre'] for x in existing],ensure_ascii=False)+
-        '. JSON {titre,originalQuery,dupeQuery}. Recherches modèles exacts.')
-    hits = [search(proposal[key]) for key in ('originalQuery','dupeQuery')]
-    if not all(hits):
-        raise ContentError(f'Comparaison sans deux produits vérifiés ({len(hits[0])} et {len(hits[1])} résultats)')
-    original, dupe = hits[0][0], hits[1][0]
-    op, dp = observed_price(original), observed_price(dupe)
-    if original['asin']==dupe['asin'] or op is None or dp is None or op<=dp:
-        raise ContentError(f'Prix observés incompatibles ({original["asin"]} {op} / {dupe["asin"]} {dp})')
-    pair = {original['asin'],dupe['asin']}
-    if any({d['original'].get('asin'),d['dupe'].get('asin')}==pair for d in existing):
-        raise ContentError(f'Paire déjà présente ({original["asin"]}/{dupe["asin"]})')
-    product_image(original)
-    product_image(dupe)
-    item = {'titre':f'{original["name"][:65]} / {dupe["name"][:65]}','publishedAt':now,
-        'original':{**product(original,now),'prix':f'{op:.2f} €'},
-        'dupe':{**product(dupe,now),'prix':f'{dp:.2f} €'},'gain':f'{op-dp:.2f} €'}
-    return merge_entries(existing,[item],'titre',1)
+    proposal, reason = None, 'Aucune proposition exploitable'
+    for _ in range(2):
+        attempt = ask('Propose UNE comparaison de deux équipements de streaming de même fonction, '+
+            'premium et abordable, sans prétendre à des performances identiques. Évite '+
+            json.dumps([x['titre'] for x in existing],ensure_ascii=False)+
+            '. JSON {titre,original:{nom,query},dupe:{nom,query}}. nom = modèle exact complet ; '+
+            'query = ce même modèle exact. L\'original doit être nettement plus cher que le dupe.'
+            +(f' La tentative précédente a échoué : {reason}. Propose un autre couple.' if reason != 'Aucune proposition exploitable' else ''))
+        original, dupe = proposal_pair(attempt)
+        if not original:
+            reason = 'JSON incomplet (original/dupe attendus avec nom et query)'
+            continue
+        original_hits, dupe_hits = search(original['query']), search(dupe['query'])
+        found_original, found_dupe = find_model(original_hits,original['nom']), find_model(dupe_hits,dupe['nom'])
+        if not found_original or not found_dupe:
+            reason = f'Modèle introuvable ({str(original.get("nom"))[:50]} / {str(dupe.get("nom"))[:50]})'
+            continue
+        op, dp = observed_price(found_original), observed_price(found_dupe)
+        if found_original['asin']==found_dupe['asin'] or op is None or dp is None or op<=dp:
+            reason = f'Prix observés incompatibles ({found_original["asin"]} {op} / {found_dupe["asin"]} {dp})'
+            continue
+        pair = {found_original['asin'],found_dupe['asin']}
+        if any({d['original'].get('asin'),d['dupe'].get('asin')}==pair for d in existing):
+            reason = f'Paire déjà présente ({found_original["asin"]}/{found_dupe["asin"]})'
+            continue
+        product_image(found_original)
+        product_image(found_dupe)
+        item = {'titre':f'{found_original["name"][:65]} / {found_dupe["name"][:65]}','publishedAt':now,
+            'original':{**product(found_original,now),'prix':f'{op:.2f} €'},
+            'dupe':{**product(found_dupe,now),'prix':f'{dp:.2f} €'},'gain':f'{op-dp:.2f} €'}
+        return merge_entries(existing,[item],'titre',1)
+    raise ContentError(reason)
+
+
+def proposal_pair(proposal):
+    """Extrait (original, dupe) du JSON proposé, sans supposer le schéma complet."""
+    if not isinstance(proposal,dict):
+        return None, None
+    parts = [proposal.get('original'),proposal.get('dupe')]
+    if not all(isinstance(part,dict) and part.get('query') and part.get('nom') for part in parts):
+        return None, None
+    return parts
+
+
+def find_model(hits, model):
+    """Résultat dont le nom désigne le modèle exact, pas un accessoire pour ce modèle."""
+    key = normalized(model)
+    if len(key) < 4:
+        return None
+    prefixes = [key]
+    tokens = key.split()
+    if len(tokens) > 2:
+        prefixes.append(' '.join(tokens[:2]))
+    candidates = [hit for hit in hits if not is_accessory(hit)]
+    for prefix in prefixes:
+        for hit in candidates:
+            if named(hit).startswith(prefix):
+                return hit
+    for hit in candidates:
+        if key in named(hit):
+            return hit
+    return None
+
+
+ACCESSORY = ('support','supports','etui','coque','cable','adaptateur','mount','holder','housse','protection','bracket','dock')
+
+
+def is_accessory(hit):
+    words = named(hit).split()
+    return bool(words) and (words[0] in ACCESSORY or words[0] == 'pour')
+
+
+def named(hit):
+    return normalized(hit.get('name',''))
+
+
+def normalized(text):
+    return re.sub(r'[^a-z0-9]+',' ',unicodedata.normalize('NFKD',str(text)).encode('ascii','ignore').decode().lower()).strip()
 
 
 def main():
