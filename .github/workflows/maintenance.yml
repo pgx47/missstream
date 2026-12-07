@@ -36,7 +36,7 @@ jobs:
       - name: Regression tests
         run: |
           python -m unittest discover -s scripts/tests -v
-          node --test src/lib/content-selection.test.mjs
+          node --test src/lib/*.test.mjs
       - name: Check products across all collections
         env:
           SCRAPER_API_KEY: ${{ secrets.SCRAPER_API_KEY }}

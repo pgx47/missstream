@@ -79,6 +79,8 @@ function buildSeoTitle(raw: string): string {
 const fullTitle = buildSeoTitle(title);
 const canonicalUrl = new URL(canonical, SITE.url).href;
 const imageUrl = new URL(image, SITE.url).href;
+// Dimensions déclarées uniquement quand elles sont exactes (l'OG par défaut est en 1200x630).
+const ogImageSize = image === '/images/og-default.webp' ? { width: 1200, height: 630 } : null;
 
 const nav = [
   { label: 'Guides', href: '/articles/' },
@@ -109,8 +111,8 @@ const nav = [
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonicalUrl} />
     <meta property="og:image" content={imageUrl} />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
+    {ogImageSize && <meta property="og:image:width" content={String(ogImageSize.width)} />}
+    {ogImageSize && <meta property="og:image:height" content={String(ogImageSize.height)} />}
     <meta property="og:image:alt" content={title} />
     <meta property="og:site_name" content={SITE.name} />
     <meta property="og:locale" content={SITE.locale} />

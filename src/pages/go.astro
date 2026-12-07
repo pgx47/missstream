@@ -16,13 +16,35 @@ import { SITE } from '../site.config';
     const p = new URLSearchParams(location.search);
     const asin = p.get('a');
     const q = p.get('q');
+
+    // Sous-tag Amazon : identifie la page d'origine dans les rapports de commissions.
+    function sourceTag() {
+      if (!document.referrer) return 'direct';
+      try {
+        const ref = new URL(document.referrer);
+        if (ref.origin !== location.origin) return 'externe';
+        return (
+          ref.pathname
+            .replace(/^\/+|\/+$/g, '')
+            .toLowerCase()
+            .replace(/[^a-z0-9]+/g, '-')
+            .replace(/^-+|-+$/g, '')
+            .slice(0, 60) || 'accueil'
+        );
+      } catch {
+        return 'direct';
+      }
+    }
+    const subtag = sourceTag();
+    const suffix = `&ascsubtag=${subtag}`;
+
     const url = asin
-      ? `https://www.amazon.fr/dp/${asin}?tag=${TAG}`
-      : `https://www.amazon.fr/s?k=${encodeURIComponent(q || 'setup streaming')}&tag=${TAG}`;
+      ? `https://www.amazon.fr/dp/${asin}?tag=${TAG}${suffix}`
+      : `https://www.amazon.fr/s?k=${encodeURIComponent(q || 'setup streaming')}&tag=${TAG}${suffix}`;
 
     // Événement prêt pour GTM/GA4 si un conteneur est ajouté plus tard.
     window.dataLayer = window.dataLayer || [];
-    window.dataLayer.push({ event: 'affiliate_redirect', asin: asin || null, query: q || null });
+    window.dataLayer.push({ event: 'affiliate_redirect', asin: asin || null, query: q || null, source: subtag });
 
     // Laisse le beacon Cloudflare Web Analytics partir avant la sortie :
     // les visites de /go/ deviennent ainsi une mesure des clics affiliés.
