@@ -11,18 +11,24 @@ KEY = os.environ.get("INDEXNOW_KEY", "")
 HOST = "missstream.xyz"
 
 
-def urls_from_sitemap() -> list[str]:
-    xml = (ROOT / "public" / "sitemap-latest.xml")
-    if not xml.exists():
-        # fallback : reconstruit depuis les fichiers
-        base = f"https://{HOST}"
-        urls = [base + "/", base + "/articles/", base + "/actualites/", base + "/bons-plans/"]
-        for d, p in [("guides", "/articles/"), ("news", "/actualites/")]:
-            for f in (ROOT / f"src/content/{d}").glob("*.mdx"):
-                urls.append(base + p + f.stem + "/")
-        return urls
+def urls_from_sitemap(root=ROOT) -> list[str]:
+    base = f"https://{HOST}"
     ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
-    return [loc.text for loc in ET.parse(xml).getroot().findall("s:url/s:loc", ns)]
+    candidates = sorted(
+        p for p in (root / "dist").glob("sitemap-*.xml") if "index" not in p.name
+    ) + [root / "public" / "sitemap-latest.xml"]
+    for xml in candidates:
+        if not xml.is_file():
+            continue
+        urls = [loc.text for loc in ET.parse(xml).getroot().findall("s:url/s:loc", ns)]
+        if urls:
+            return urls
+    # fallback : reconstruit depuis les fichiers de contenu
+    urls = [base + "/", base + "/articles/", base + "/actualites/", base + "/bons-plans/"]
+    for d, p in [("guides", "/articles/"), ("news", "/actualites/")]:
+        for f in (root / f"src/content/{d}").glob("*.mdx"):
+            urls.append(base + p + f.stem + "/")
+    return urls
 
 
 def main() -> int:

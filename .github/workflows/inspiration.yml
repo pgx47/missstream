@@ -76,3 +76,8 @@ jobs:
           git pull --rebase origin main
           git push
           gh workflow run deploy.yml
+      - name: Ping IndexNow
+        if: inputs.dry_run != true
+        env:
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+        run: python scripts/indexnow.py
