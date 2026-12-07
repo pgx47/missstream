@@ -55,6 +55,16 @@ class WeeklyTests(unittest.TestCase):
         with patch.object(weekly,'ask',return_value=proposal),patch.object(weekly,'search',side_effect=[[HITS[0]],[HITS[1]]]):
             with self.assertRaises(ValueError): weekly.alternatives([],NOW)
 
+    def test_dupe_failure_reason_is_publishable(self):
+        proposal={'titre':'Claim','originalQuery':'o','dupeQuery':'d'}
+        with patch.object(weekly,'ask',return_value=proposal),patch.object(weekly,'search',side_effect=[[HITS[0]],[HITS[1]]]):
+            with self.assertRaises(weekly.ContentError) as ctx:
+                weekly.alternatives([],NOW)
+        self.assertTrue(ctx.exception.safe)
+        self.assertIn('Prix observés incompatibles',str(ctx.exception))
+        self.assertIn(HITS[0]['asin'],str(ctx.exception))
+        self.assertIn(HITS[1]['asin'],str(ctx.exception))
+
     def test_pack_identity_and_content_are_not_regenerated(self):
         packs=[{'id':'studio','budget':'900 €','items':[{'asin':HITS[0]['asin'],'nom':'Original'}]}]
         maintained=maintain_packs(copy.deepcopy(packs),{HITS[0]['asin']:{'status':'unavailable'}})

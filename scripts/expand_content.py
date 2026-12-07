@@ -28,6 +28,11 @@ class StageError(RuntimeError):
     safe = True
 
 
+class ContentError(ValueError):
+    """Échec éditorial au message curé (identifiants et prix observés publics)."""
+    safe = True
+
+
 def check(response, stage):
     if response.status_code >= 400:
         host = urllib.parse.urlsplit(response.url).netloc
@@ -62,7 +67,7 @@ def search(query):
     check(response, f'recherche « {query[:40]} »')
     data = response.json()
     if not isinstance(data.get('results'),list):
-        raise ValueError('Réponse de recherche invalide')
+        raise ContentError('Réponse de recherche invalide')
     return [h for h in data['results'] if isinstance(h,dict) and ASIN.fullmatch(str(h.get('asin','')))
             and h.get('name') and h.get('in_stock') is not False
             and h.get('availability') not in ('out_of_stock','unavailable')]
@@ -77,7 +82,7 @@ def product_image(hit):
     path = ROOT / f'public/images/products/{hit["asin"]}.webp'
     if not path.exists():
         if not hit.get('image'):
-            raise ValueError('Image produit absente')
+            raise ContentError(f'Image produit absente ({hit.get("asin", "?")})')
         response = check(requests.get(hit['image'],timeout=30), 'image produit')
         image = Image.open(io.BytesIO(response.content)).convert('RGB')
         image.thumbnail((600,600))
@@ -90,7 +95,7 @@ def cover(theme, slug):
     account = os.environ.get('CLOUDFLARE_ACCOUNT_ID')
     token = os.environ.get('CF_AI_TOKEN') or os.environ.get('CLOUDFLARE_API_TOKEN')
     if not account or not token:
-        raise ValueError('Configuration image manquante : inspiration conservée hors publication')
+        raise ContentError('Configuration image manquante : inspiration conservée hors publication')
     response = requests.post(f'https://api.cloudflare.com/client/v4/accounts/{account}/ai/run/@cf/black-forest-labs/flux-1-schnell',
         headers={'Authorization':f'Bearer {token}'},
         json={'prompt':f'Photorealistic streaming desk inspiration, {theme}, cozy bright soft light, realistic proportions, no text, no watermark, no people','steps':4},timeout=90)
@@ -98,7 +103,7 @@ def cover(theme, slug):
         raise StageError('image de couverture: refus Cloudflare'+cf_detail(response))
     image = Image.open(io.BytesIO(base64.b64decode(response.json()['result']['image']))).convert('RGB')
     if min(image.size) < 256:
-        raise ValueError('Image générée trop petite')
+        raise ContentError('Image générée trop petite')
     path = ROOT / f'public/images/lookbook/{slug}.webp'
     path.parent.mkdir(parents=True,exist_ok=True)
     image.save(path,'WEBP',quality=85)
@@ -124,7 +129,7 @@ def inspiration(existing, now):
         '. JSON {titre,description,queries:[4 recherches produits précises]}. Description seulement esthétique, sans allégations techniques.')
     title = str(proposal['titre']).strip()[:100]
     if not title or any(x['titre'].casefold()==title.casefold() for x in existing):
-        raise ValueError('Titre vide ou déjà présent')
+        raise ContentError('Titre vide ou déjà présent')
     products, seen = [], set()
     for query in proposal['queries'][:5]:
         hits = search(query)
@@ -134,7 +139,7 @@ def inspiration(existing, now):
             products.append(product(hit,now))
             seen.add(hit['asin'])
     if len(products)<3:
-        raise ValueError('Moins de trois produits vérifiés : pas de publication')
+        raise ContentError(f'Moins de trois produits vérifiés ({len(products)}) : pas de publication')
     slug = re.sub(r'[^a-z0-9]+','-',unicodedata.normalize('NFKD',title).encode('ascii','ignore').decode().lower()).strip('-')
     slug = f'{slug}-{now[:10]}'
     image = cover(title,slug)
@@ -164,7 +169,7 @@ def decor(existing, now):
             'prix':f'{price:.2f} €','image':image,'publishedAt':now})
         seen.add(hit['asin'])
     if not candidates:
-        raise ValueError('Aucun nouvel objet vérifié avec prix et image')
+        raise ContentError(f'Aucun nouvel objet vérifié avec prix et image (sur {len(proposal.get("items", []))} requêtes)')
     return merge_entries(existing,candidates,'asin',4)
 
 
@@ -177,14 +182,14 @@ def alternatives(existing, now):
         '. JSON {titre,originalQuery,dupeQuery}. Recherches modèles exacts.')
     hits = [search(proposal[key]) for key in ('originalQuery','dupeQuery')]
     if not all(hits):
-        raise ValueError('Comparaison sans deux produits vérifiés')
+        raise ContentError(f'Comparaison sans deux produits vérifiés ({len(hits[0])} et {len(hits[1])} résultats)')
     original, dupe = hits[0][0], hits[1][0]
     op, dp = observed_price(original), observed_price(dupe)
     if original['asin']==dupe['asin'] or op is None or dp is None or op<=dp:
-        raise ValueError('Prix observés incompatibles avec une alternative moins chère')
+        raise ContentError(f'Prix observés incompatibles ({original["asin"]} {op} / {dupe["asin"]} {dp})')
     pair = {original['asin'],dupe['asin']}
     if any({d['original'].get('asin'),d['dupe'].get('asin')}==pair for d in existing):
-        raise ValueError('Paire déjà présente')
+        raise ContentError(f'Paire déjà présente ({original["asin"]}/{dupe["asin"]})')
     product_image(original)
     product_image(dupe)
     item = {'titre':f'{original["name"][:65]} / {dupe["name"][:65]}','publishedAt':now,
