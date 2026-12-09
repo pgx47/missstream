@@ -280,5 +280,38 @@
       }
     ],
     "publishedAt": "2026-12-03T09:39:10.335582+00:00"
+  },
+  {
+    "id": "studio-memphis-stratifie-gris-perle-verre-fume-et-geometries-colorees-2026-12-09",
+    "titre": "Studio Memphis : stratifié gris perle, verre fumé et géométries colorées",
+    "description": "Un bureau de stream aux airs de studio des années 80 revisité : plateau en stratifié gris perle, piètement tubulaire noir mat, et un jeu de volumes géométriques posés comme des sculptures. Le verre fumé adoucit la lumière en surfaces laiteuses, tandis que des touches de rose saumon, bleu pétrole et terracotta s'alignent en bandes, damiers et cercle",
+    "image": "/images/lookbook/studio-memphis-stratifie-gris-perle-verre-fume-et-geometries-colorees-2026-12-09.webp",
+    "produits": [
+      {
+        "nom": "AMERLIFE 6 Drawer Dresser, Modern Storage Chest, High Gloss Finish, Grey",
+        "asin": "B0DMSNP2PL",
+        "verifiedAt": "2026-12-09T22:57:43.651081+00:00",
+        "sourceUrl": "https://www.amazon.fr/dp/B0DMSNP2PL"
+      },
+      {
+        "nom": "Black Globe Table Lamp with Milk Glass Shade, Plug-in Bedside Lamp",
+        "asin": "B0F1K5XPQY",
+        "verifiedAt": "2026-12-09T22:57:43.651081+00:00",
+        "sourceUrl": "https://www.amazon.fr/dp/B0F1K5XPQY"
+      },
+      {
+        "nom": "Soaoo 4 Pack Acrylic Small Floating Shelves Neon Acrylic Floating Shelf",
+        "asin": "B0CJ93K7R8",
+        "verifiedAt": "2026-12-09T22:57:43.651081+00:00",
+        "sourceUrl": "https://www.amazon.fr/dp/B0CJ93K7R8"
+      },
+      {
+        "nom": "8x10 Terracotta Rust Earth Tone Vintage Boho Oriental Washable Area Rug OEKO-TEX STANDARD 100",
+        "asin": "B0D7QCQL9X",
+        "verifiedAt": "2026-12-09T22:57:43.651081+00:00",
+        "sourceUrl": "https://www.amazon.fr/dp/B0D7QCQL9X"
+      }
+    ],
+    "publishedAt": "2026-12-09T22:57:43.651081+00:00"
   }
 ]
