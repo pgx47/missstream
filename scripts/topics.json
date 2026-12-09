@@ -239,7 +239,9 @@
       "Brennenstuhl Multiprise Premium-Line USB Blanc",
       "Belkin Multiprise USB Blanche"
     ],
-    "status": "pending"
+    "status": "done",
+    "vs_extra": "",
+    "slug": "multiprise-blanche-avec-usb-pour-bureau-de-stream"
   },
   {
     "keyword": "Elgato Stream Deck Neo vs MK.2",
