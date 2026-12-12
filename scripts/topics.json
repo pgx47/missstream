@@ -257,7 +257,9 @@
     "type": "vs",
     "silo": "audio",
     "categorie": "micros",
-    "status": "pending"
+    "status": "done",
+    "vs_extra": "FORMAT DUEL OBLIGATOIRE : tableau comparatif point par point dès l'intro, sections 'X gagne si...' / 'Y gagne si...', verdict sans compromis final ('lequel acheter selon votre budget').",
+    "slug": "razer-seiren-mini-vs-fifine-am8-blanc"
   },
   {
     "keyword": "Insta360 Link 2 vs Obsbot Tiny 2",
