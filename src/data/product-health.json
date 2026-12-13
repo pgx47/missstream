@@ -1,5 +1,5 @@
 {
-  "cursor": 40,
+  "cursor": 80,
   "products": {
     "B0002E4Z8M": {
       "status": "available",
@@ -340,17 +340,343 @@
       "avis": 10950,
       "price": 79.99,
       "checkedAt": "2026-12-07T13:55:47.080718+00:00",
-      "lastAttemptAt": "2026-12-07T13:55:47.080718+00:00",
-      "lastAttemptStatus": "available"
+      "lastAttemptAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptStatus": "unknown"
     },
     "B083ZCR7N8": {
       "status": "available",
       "nom": "VASAGLE Bookcase Bookshelf, Tempered Glass Bookshelves, Steel Frame",
       "stars": 4.5,
-      "avis": 2919,
-      "price": 35.85,
-      "checkedAt": "2026-12-07T13:55:47.080718+00:00",
-      "lastAttemptAt": "2026-12-07T13:55:47.080718+00:00",
+      "avis": 2923,
+      "price": 35.95,
+      "checkedAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B085TFF7M1": {
+      "status": "available",
+      "nom": "Logitech C920x HD Pro PC Webcam with Microphone, Full HD 1080p/30fps Video ECOLOGO Carbon Neutral Certified by SCS Global Services ECOLOGO",
+      "stars": 4.6,
+      "avis": 22163,
+      "checkedAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B0896XK7XZ": {
+      "status": "available",
+      "nom": "Crosley CR1120A-SI Diner Jukebox Radio, Silver",
+      "stars": 4,
+      "avis": 351,
+      "price": 65.05,
+      "checkedAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B08HVZ2LHS": {
+      "status": "available",
+      "nom": "Peg Board Wall Organizer – Plastic Pegboard Panels, Modular Peg Board Storage System For Home Office, Craft Room, Gaming Setup (White, 22″×22″)",
+      "stars": 4.2,
+      "avis": 1766,
+      "price": 36.24,
+      "checkedAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B08KKBSDTY": {
+      "status": "available",
+      "nom": "Logitech G335 Wired Gaming Headset (with Flip to Mute Microphone) - Black",
+      "stars": 4.3,
+      "avis": 7509,
+      "price": 59.82,
+      "checkedAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B08P7QTZM5": {
+      "status": "available",
+      "nom": "Electro-Voice RE20-BLACK Dynamic Broadcast Announcer Microphone, Black (RE20)",
+      "stars": 4.8,
+      "avis": 445,
+      "price": 417.33,
+      "checkedAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B08PFB4HDT": {
+      "status": "available",
+      "nom": "Alex Tech 10ft - 1/2 inch Cord Protector Wire Loom Tubing Cable Sleeve Split Sleeving for USB Cable Power Cord Audio Video Cable - Protect Cat from Chewing Cords - White",
+      "stars": 4.7,
+      "avis": 86174,
+      "price": 9.99,
+      "checkedAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B08SC6Y5XN": {
+      "status": "available",
+      "nom": "Weewooday 4 Pieces Headphone Hanger Headset Stand Holder, White",
+      "stars": 4.4,
+      "avis": 1586,
+      "price": 9.29,
+      "checkedAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B08WYX2CNY": {
+      "status": "available",
+      "nom": "Fujifilm Instax Mini 12 Instant Camera Pastel Blue + Fuji Film Value Pack (40 Sheets) + Shutter Accessories Bundle, Incl. Compatible Carrying Case, Quicksand Beads Photo Album 64 Pockets",
+      "stars": 4.6,
+      "avis": 2060,
+      "price": 143.09,
+      "checkedAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B08XYBD1B6": {
+      "status": "unknown",
+      "lastAttemptAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptStatus": "unknown"
+    },
+    "B08YX6B3Z7": {
+      "status": "unknown",
+      "lastAttemptAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptStatus": "unknown"
+    },
+    "B092245PMW": {
+      "status": "available",
+      "nom": "Nixie Tube Clock Walnut Digital Clock, Support Wi-Fi Time SYNC, Alarm & Timer, 12/24H Display, A Retro Gift for Friends (Wood Grain)",
+      "stars": 4,
+      "avis": 628,
+      "price": 64.12,
+      "checkedAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B0963J2CQ7": {
+      "status": "available",
+      "nom": "Lepro LED Desk Lamp with USB Charging Port for Dorm Room, 700LM 9.5W, White Recycled Claim Standard Blended",
+      "stars": 4.7,
+      "avis": 2696,
+      "price": 23.99,
+      "checkedAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B096THSHLP": {
+      "status": "available",
+      "nom": "Skytex Softbox Lighting Kit 2Pack 20x28in Soft Box | 85W 2700-6400K E27 LED Bulb Continuous Photography Lighting, Photo Studio Lights Equipment for Camera Shooting, Video Recording",
+      "stars": 4.4,
+      "avis": 1831,
+      "price": 69.99,
+      "checkedAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B097376LKF": {
+      "status": "available",
+      "nom": "Elgato Wave Mic Arm Low Profile Microphone Boom Arm",
+      "stars": 4.7,
+      "avis": 5170,
+      "price": 65.05,
+      "checkedAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B09738CV2G": {
+      "status": "available",
+      "nom": "Elgato Stream Deck MK.2 Studio Controller, 15 Macro Keys",
+      "stars": 4.8,
+      "avis": 10578,
+      "price": 111.53,
+      "checkedAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B0991Q94KP": {
+      "status": "available",
+      "nom": "Govee 16.4ft RGBIC LED Strip Lights, LED Lights for Bedroom, APP Control",
+      "stars": 4.4,
+      "avis": 27578,
+      "price": 10.21,
+      "checkedAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B099XG1QNV": {
+      "status": "available",
+      "nom": "Logitech G713 Wired Mechanical Gaming Keyboard - White Mist",
+      "stars": 4.8,
+      "avis": 276,
+      "checkedAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B09BCVG1VW": {
+      "status": "available",
+      "nom": "Godox SL-60W SL60W Daylight Led Video Light, 5600K Bright Studio Led Light, CRI95+Qa>90,Wirelessly Adjust Brightness,Bowens Mount LED Continuous Light for Video Recording Wedding Outdoor Photography Global Recycled Standard Global Recycled Standard Global Recycled Standard",
+      "stars": 4.8,
+      "avis": 505,
+      "price": 109.0,
+      "checkedAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B09BL4XN2C": {
+      "status": "available",
+      "nom": "Hairui Lighted Maple Leaf Garland with Timer 6FT 24 Warm White LED, Fall Garland with Lights Battery Operated for Thanksgiving Harvest Christmas Wedding Decoration Indoor Outdoor",
+      "stars": 4.3,
+      "avis": 2906,
+      "price": 22.11,
+      "checkedAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B09CHF68L1": {
+      "status": "unknown",
+      "lastAttemptAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptStatus": "unknown"
+    },
+    "B09DTHZS6B": {
+      "status": "available",
+      "nom": "Logitech Brio 4K Ultra HD Webcam",
+      "stars": 4,
+      "avis": 175,
+      "price": 138.49,
+      "checkedAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B09H3YWPCH": {
+      "status": "available",
+      "nom": "Divoom Pixoo-64 - WiFi Pixel Cloud Digital Frame with APP Control,64 X 64 LED Panel Display Frame for Gaming Room Decoration/Social Media Fans Counter ClimatePartner Verified",
+      "stars": 4.2,
+      "avis": 1557,
+      "price": 113.04,
+      "checkedAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B09HL4GZF9": {
+      "status": "available",
+      "nom": "Arturia MiniFuse USB Audio & MIDI Interface, MiniFuse 2",
+      "stars": 4.7,
+      "avis": 1259,
+      "price": 184.96,
+      "checkedAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B09HL4T36F": {
+      "status": "available",
+      "nom": "Arturia MiniFuse USB Audio & MIDI Interface, MiniFuse 1",
+      "stars": 4.7,
+      "avis": 1084,
+      "price": 110.61,
+      "checkedAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B09JRZC2FY": {
+      "status": "unknown",
+      "lastAttemptAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptStatus": "unknown"
+    },
+    "B09JSF6XSG": {
+      "status": "available",
+      "nom": "16.5 inch Avocado Plush Toy Pillow Gift, Lovely Fruit Plush Toy Doll, Suitable for Children, Girls, Boys and Holiday Gifts",
+      "stars": 4.4,
+      "avis": 104,
+      "price": 15.99,
+      "checkedAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B09K41V8HQ": {
+      "status": "unknown",
+      "lastAttemptAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptStatus": "unknown"
+    },
+    "B09MF72HG3": {
+      "status": "unknown",
+      "lastAttemptAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptStatus": "unknown"
+    },
+    "B09MKPDJRT": {
+      "status": "available",
+      "nom": "DREO Tower Fan for Bedroom, 28ft/s Velocity, Ultra Quiet Fan, 8 Speeds",
+      "stars": 4.6,
+      "avis": 99171,
+      "price": 55.73,
+      "checkedAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B09NBWL8J5": {
+      "status": "available",
+      "nom": "Logitech G Pro X Superlight 2 Lightspeed Wireless Gaming Mouse, Black Carbon Neutral Certified by SCS Global Services",
+      "stars": 4.5,
+      "avis": 2413,
+      "checkedAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B09NBWWP79": {
+      "status": "unknown",
+      "lastAttemptAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptStatus": "unknown"
+    },
+    "B09PV4X7SB": {
+      "status": "available",
+      "nom": "Logitech C920x HD Pro + Logitech for Creators Litra Glow - The Perfect Solution for Great on-Camera Looks",
+      "stars": 4.7,
+      "avis": 249,
+      "checkedAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B09SGS3X7W": {
+      "status": "available",
+      "nom": "HyperX Wrist Rest – Tenkeyless – Cooling Gel – Memory Foam – Anti-Slip,Black",
+      "stars": 4.5,
+      "avis": 2319,
+      "price": 13.93,
+      "checkedAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B09TWN89VW": {
+      "status": "unknown",
+      "lastAttemptAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptStatus": "unknown"
+    },
+    "B09TYM2CCP": {
+      "status": "available",
+      "nom": "Mid Century Accent Chair with Wood Arms and Metal Legs, Orange",
+      "stars": 4.4,
+      "avis": 18,
+      "price": 69.99,
+      "checkedAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B09V12PT9H": {
+      "status": "unknown",
+      "lastAttemptAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptStatus": "unknown"
+    },
+    "B0B28VYC8S": {
+      "status": "unknown",
+      "lastAttemptAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptStatus": "unknown"
+    },
+    "B0B4VX2CQG": {
+      "status": "available",
+      "nom": "Nixie Tube Clock with Wi-Fi SYNC, Alarm & Timer, 12/24H Display, No Assembly Required - A Retro Gift for Friends (Wood Grain)",
+      "stars": 4.3,
+      "avis": 883,
+      "price": 73.98,
+      "checkedAt": "2026-12-13T20:57:40.234806+00:00",
+      "lastAttemptAt": "2026-12-13T20:57:40.234806+00:00",
       "lastAttemptStatus": "available"
     }
   }

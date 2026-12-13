@@ -5,7 +5,10 @@
     "produits": [
       {
         "nom": "Divoom Pixoo-64 écran pixel rétro",
-        "asin": "B09H3YWPCH"
+        "asin": "B09H3YWPCH",
+        "productStatus": "available",
+        "stars": 4.2,
+        "avis": 1557
       },
       {
         "nom": "Tamagotchi Uni",
@@ -28,11 +31,17 @@
       },
       {
         "nom": "Logitech G715",
-        "asin": "B099XG1QNV"
+        "asin": "B099XG1QNV",
+        "productStatus": "available",
+        "stars": 4.8,
+        "avis": 276
       },
       {
         "nom": "Elgato Stream Deck MK.2 (édition blanche)",
-        "asin": "B09738CV2G"
+        "asin": "B09738CV2G",
+        "productStatus": "available",
+        "stars": 4.8,
+        "avis": 10578
       }
     ],
     "image": "/images/lookbook/minimal.webp"
@@ -237,7 +246,10 @@
         "nom": "Mid Century Accent Chair with Wood Arms and Metal Legs, Orange",
         "asin": "B09TYM2CCP",
         "verifiedAt": "2026-11-25T18:19:26.405558+00:00",
-        "sourceUrl": "https://www.amazon.fr/dp/B09TYM2CCP"
+        "sourceUrl": "https://www.amazon.fr/dp/B09TYM2CCP",
+        "productStatus": "available",
+        "stars": 4.4,
+        "avis": 18
       },
       {
         "nom": "8x10 Brown Area Rugs Washable Vintage Large Rug for Living Room OEKO-TEX STANDARD 100",

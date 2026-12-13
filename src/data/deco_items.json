@@ -21,7 +21,10 @@
     "cat": "gadgets-y2k",
     "prix": "≈ 45 €",
     "desc": "Cadre pixel-art animé : météo, score Twitch, horloge.",
-    "badge": "Coup de cœur"
+    "badge": "Coup de cœur",
+    "productStatus": "available",
+    "stars": 4.2,
+    "avis": 1557
   },
   {
     "nom": "Clavier mécanique rétro machine à écrire",
@@ -35,7 +38,10 @@
     "asin": "B0991Q94KP",
     "cat": "lumieres",
     "prix": "≈ 20 €",
-    "desc": "Dégradés de couleurs animés derrière le bureau."
+    "desc": "Dégradés de couleurs animés derrière le bureau.",
+    "productStatus": "available",
+    "stars": 4.4,
+    "avis": 27578
   },
   {
     "nom": "Guirlande feuilles d'érable lumineuse",
@@ -43,7 +49,10 @@
     "cat": "kawaii",
     "prix": "≈ 15 €",
     "desc": "Ambiance automne cozy instantanée.",
-    "badge": "Saisonnier"
+    "badge": "Saisonnier",
+    "productStatus": "available",
+    "stars": 4.3,
+    "avis": 2906
   },
   {
     "nom": "Bougies LED flamme vacillante (lot)",
@@ -111,7 +120,10 @@
     "cat": "gadgets-y2k",
     "prix": "≈ 55 €",
     "desc": "Horloge nixie/LED rétro pour vibe Y2K.",
-    "badge": "Tendance"
+    "badge": "Tendance",
+    "productStatus": "available",
+    "stars": 4.3,
+    "avis": 883
   },
   {
     "nom": "Retro Wall Phone Decor, Vintage Rotary Telephone Decorative ",
@@ -410,7 +422,10 @@
     "asin": "B09JSF6XSG",
     "cat": "kawaii",
     "prix": "≈ 15 €",
-    "desc": ""
+    "desc": "",
+    "productStatus": "available",
+    "stars": 4.4,
+    "avis": 104
   },
   {
     "nom": "Emotional Comfort Plush Avocados, Squishy Halloween Stuffed ",
@@ -522,7 +537,10 @@
     "asin": "B092245PMW",
     "cat": "gadgets-y2k",
     "prix": "≈ 45 €",
-    "desc": ""
+    "desc": "",
+    "productStatus": "available",
+    "stars": 4,
+    "avis": 628
   },
   {
     "nom": "Imitation Nixie Tube Clock RGB Creative Clock with 16 Millio",
@@ -660,7 +678,10 @@
     "asin": "B0896XK7XZ",
     "cat": "gadgets-y2k",
     "prix": "≈ 45 €",
-    "desc": ""
+    "desc": "",
+    "productStatus": "available",
+    "stars": 4,
+    "avis": 351
   },
   {
     "nom": "Victrola Redding - Bluetooth Jukebox Speaker with Lightshow ",
@@ -691,7 +712,10 @@
     "asin": "B08WYX2CNY",
     "cat": "gadgets-y2k",
     "prix": "≈ 45 €",
-    "desc": ""
+    "desc": "",
+    "productStatus": "available",
+    "stars": 4.6,
+    "avis": 2060
   },
   {
     "nom": "Fujifilm Instax Mini 12 Instant Film Camera Pastel Blue, Fuj",
@@ -705,7 +729,10 @@
     "asin": "B08HVZ2LHS",
     "cat": "rangement",
     "prix": "≈ 20 €",
-    "desc": ""
+    "desc": "",
+    "productStatus": "available",
+    "stars": 4.2,
+    "avis": 1766
   },
   {
     "nom": "2-Pack Replaceable Pegboard Display Stand, 10.63x14.76 in, 2",
@@ -778,7 +805,10 @@
     "asin": "B08PFB4HDT",
     "cat": "rangement",
     "prix": "≈ 20 €",
-    "desc": ""
+    "desc": "",
+    "productStatus": "available",
+    "stars": 4.7,
+    "avis": 86174
   },
   {
     "nom": "Braided Cable Sleeve White, 1/2 Inch Nominal Self-Closing Sp",

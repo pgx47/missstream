@@ -7,7 +7,10 @@
     "items": [
       {
         "nom": "Logitech G335 — casque blanc léger",
-        "asin": "B08KKBSDTY"
+        "asin": "B08KKBSDTY",
+        "productStatus": "available",
+        "stars": 4.3,
+        "avis": 7509
       },
       {
         "nom": "Fifine AM8 — micro USB/XLR blanc",
@@ -15,7 +18,10 @@
       },
       {
         "nom": "New Bee Support Casque Blanc",
-        "asin": "B08SC6Y5XN"
+        "asin": "B08SC6Y5XN",
+        "productStatus": "available",
+        "stars": 4.4,
+        "avis": 1586
       },
       {
         "nom": "Tapis de souris XXL pastel",
@@ -31,7 +37,10 @@
     "items": [
       {
         "nom": "Elgato Stream Deck MK.2 (édition blanche)",
-        "asin": "B09738CV2G"
+        "asin": "B09738CV2G",
+        "productStatus": "available",
+        "stars": 4.8,
+        "avis": 10578
       },
       {
         "nom": "Elgato Key Light Mini",
@@ -70,7 +79,10 @@
       },
       {
         "nom": "Elgato Wave Mic Arm LP blanc",
-        "asin": "B097376LKF"
+        "asin": "B097376LKF",
+        "productStatus": "available",
+        "stars": 4.7,
+        "avis": 5170
       }
     ]
   }

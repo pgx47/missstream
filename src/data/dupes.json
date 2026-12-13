@@ -83,14 +83,20 @@
       "asin": "B09DTHZS6B",
       "verifiedAt": "2026-12-07T13:57:43.080114+00:00",
       "sourceUrl": "https://www.amazon.fr/dp/B09DTHZS6B",
-      "prix": "139.02 €"
+      "prix": "139.02 €",
+      "productStatus": "available",
+      "stars": 4,
+      "avis": 175
     },
     "dupe": {
       "nom": "Logitech C920x HD Pro PC Webcam with Microphone, Full HD 1080p/30fps Video ECOLOGO Carbon Neutral Certified by SCS Global Services ECOLOGO",
       "asin": "B085TFF7M1",
       "verifiedAt": "2026-12-07T13:57:43.080114+00:00",
       "sourceUrl": "https://www.amazon.fr/dp/B085TFF7M1",
-      "prix": "72.19 €"
+      "prix": "72.19 €",
+      "productStatus": "available",
+      "stars": 4.6,
+      "avis": 22163
     },
     "gain": "66.83 €"
   }

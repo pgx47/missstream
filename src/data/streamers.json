@@ -24,7 +24,7 @@
       {
         "cat": "Périphériques",
         "nom": "Logitech G Pro X Superlight 2",
-        "avis": "La souris pro par défaut : ultra légère, zéro latence.",
+        "avis": 2413,
         "dupe": {
           "nom": "Logitech G305 blanc",
           "asin": "B07CMS5Q6N",
@@ -32,7 +32,9 @@
           "stars": 4.6,
           "avis": 11183
         },
-        "asin": "B09NBWL8J5"
+        "asin": "B09NBWL8J5",
+        "productStatus": "available",
+        "stars": 4.5
       },
       {
         "cat": "PC & Image",
@@ -50,7 +52,10 @@
         "avis": 20300,
         "dupe": {
           "nom": "Logitech G335 blanc",
-          "asin": "B08KKBSDTY"
+          "asin": "B08KKBSDTY",
+          "productStatus": "available",
+          "stars": 4.3,
+          "avis": 7509
         },
         "asin": "B0011UB9CQ",
         "productStatus": "available",
@@ -179,8 +184,10 @@
       {
         "cat": "Périphériques",
         "nom": "Logitech G Pro X Superlight 2",
-        "avis": "La référence esport, utilisée par toute la scène CS2.",
-        "asin": "B09NBWL8J5"
+        "avis": 2413,
+        "asin": "B09NBWL8J5",
+        "productStatus": "available",
+        "stars": 4.5
       },
       {
         "cat": "PC & Image",
@@ -220,8 +227,10 @@
       {
         "cat": "Audio",
         "nom": "Electro-Voice RE20",
-        "avis": "Le micro broadcast des grandes radios.",
-        "asin": "B08P7QTZM5"
+        "avis": 445,
+        "asin": "B08P7QTZM5",
+        "productStatus": "available",
+        "stars": 4.8
       },
       {
         "cat": "Périphériques",
@@ -277,8 +286,10 @@
       {
         "cat": "Périphériques",
         "nom": "Elgato Stream Deck",
-        "avis": "Le contrôle total du live.",
-        "asin": "B09738CV2G"
+        "avis": 10578,
+        "asin": "B09738CV2G",
+        "productStatus": "available",
+        "stars": 4.8
       },
       {
         "cat": "PC & Image",
@@ -314,8 +325,10 @@
       {
         "cat": "Périphériques",
         "nom": "Logitech G Pro X Superlight",
-        "avis": "La souris des compétitrices.",
-        "asin": "B09NBWL8J5"
+        "avis": 2413,
+        "asin": "B09NBWL8J5",
+        "productStatus": "available",
+        "stars": 4.5
       },
       {
         "cat": "PC & Image",
@@ -405,14 +418,18 @@
       {
         "cat": "Périphériques",
         "nom": "Elgato Stream Deck MK.2",
-        "avis": "Régie pratique pour piloter scènes et alertes sans lâcher le clavier ou la manette.",
-        "asin": "B09738CV2G"
+        "avis": 10578,
+        "asin": "B09738CV2G",
+        "productStatus": "available",
+        "stars": 4.8
       },
       {
         "cat": "Périphériques",
         "nom": "Logitech G Pro X Superlight",
-        "avis": "Souris légère et fiable pour le jeu, même si son prix reste élevé.",
-        "asin": "B09NBWL8J5"
+        "avis": 2413,
+        "asin": "B09NBWL8J5",
+        "productStatus": "available",
+        "stars": 4.5
       },
       {
         "cat": "PC & Image",
@@ -450,8 +467,10 @@
       {
         "cat": "Périphériques",
         "nom": "Logitech G Pro X Superlight 2",
-        "avis": "Ultralégère et sans fil impeccable pour les longues sessions, même si le tarif reste difficile à justifier pour un usage purement variété.",
-        "asin": "B09NBWL8J5"
+        "avis": 2413,
+        "asin": "B09NBWL8J5",
+        "productStatus": "available",
+        "stars": 4.5
       },
       {
         "cat": "Périphériques",
@@ -496,8 +515,10 @@
       {
         "cat": "Périphériques",
         "nom": "Logitech G Pro X Superlight 2",
-        "avis": "Souris légère et fiable pour Valorant, même si son prix reste élevé pour un gain finalement assez marginal.",
-        "asin": "B09NBWL8J5"
+        "avis": 2413,
+        "asin": "B09NBWL8J5",
+        "productStatus": "available",
+        "stars": 4.5
       },
       {
         "cat": "Périphériques",
@@ -540,14 +561,18 @@
       {
         "cat": "Périphériques",
         "nom": "Logitech G Pro X Superlight 2",
-        "avis": "Souris légère et fiable pour le variety, avec une autonomie confortable et un clic précis.",
-        "asin": "B09NBWL8J5"
+        "avis": 2413,
+        "asin": "B09NBWL8J5",
+        "productStatus": "available",
+        "stars": 4.5
       },
       {
         "cat": "Périphériques",
         "nom": "Elgato Stream Deck MK.2",
-        "avis": "Pratique pour lancer scènes, alertes et sons sans quitter le jeu, même si on peut vite multiplier les raccourcis.",
-        "asin": "B09738CV2G"
+        "avis": 10578,
+        "asin": "B09738CV2G",
+        "productStatus": "available",
+        "stars": 4.8
       },
       {
         "cat": "PC & Image",
@@ -583,8 +608,10 @@
       {
         "cat": "Périphériques",
         "nom": "Logitech G Pro X Superlight 2",
-        "avis": "Souris ultra légère et fiable, le choix par défaut du compétitif, même si le prix reste élevé pour ce qu'elle propose.",
-        "asin": "B09NBWL8J5"
+        "avis": 2413,
+        "asin": "B09NBWL8J5",
+        "productStatus": "available",
+        "stars": 4.5
       },
       {
         "cat": "Périphériques",
