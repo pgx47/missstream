@@ -266,7 +266,9 @@
     "type": "vs",
     "silo": "video",
     "categorie": "webcam",
-    "status": "pending"
+    "status": "done",
+    "vs_extra": "FORMAT DUEL OBLIGATOIRE : tableau comparatif point par point dès l'intro, sections 'X gagne si...' / 'Y gagne si...', verdict sans compromis final ('lequel acheter selon votre budget').",
+    "slug": "insta360-link-2-vs-obsbot-tiny-2"
   },
   {
     "keyword": "Logitech G715 vs Keychron Q1 Pro blanc",
