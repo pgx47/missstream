@@ -57,17 +57,7 @@
     "note": null,
     "image": "/images/deals/products/B0D81KDVJQ.webp",
     "stars": 4.7,
-    "avis": 235
-  },
-  {
-    "asin": "B0CTJ7PVN1",
-    "nom": "Shure MV7 — micro dynamique blanc",
-    "categorie": "Micros",
-    "badge": "Promo en cours",
-    "note": "USB + XLR, le choix long terme.",
-    "image": "/images/deals/products/B0CTJ7PVN1.webp",
-    "stars": 4.7,
-    "avis": 1206
+    "avis": 238
   },
   {
     "asin": "B0DXKY469R",
@@ -198,5 +188,15 @@
     "image": "/images/deals/products/B0FLD7FK7C.webp",
     "stars": 4.2,
     "avis": 331
+  },
+  {
+    "asin": "B0CTJ7PVN1",
+    "nom": "Shure MV7 — micro dynamique blanc",
+    "categorie": "Micros",
+    "badge": "Bien noté",
+    "note": "USB + XLR, le choix long terme.",
+    "image": "/images/deals/products/B0CTJ7PVN1.webp",
+    "stars": 4.7,
+    "avis": 1222
   }
 ]
