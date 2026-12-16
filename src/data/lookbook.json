@@ -325,5 +325,38 @@
       }
     ],
     "publishedAt": "2026-12-09T22:57:43.651081+00:00"
+  },
+  {
+    "id": "atelier-ceramique-wabi-sabi-chene-blond-gres-brut-et-enduit-sable-2026-12-16",
+    "titre": "Atelier céramique wabi-sabi : chêne blond, grès brut et enduit sable",
+    "description": "Un bureau de stream pensé comme un atelier de poterie japonais apaisé : murs en enduit mat couleur sable clair, sol en bois patiné clair, bureau en chêne blond huilé aux lignes sobres et sans quincaillerie apparente. Sur les étagères, des pièces en grès brut, émaillées de blanc laiteux ou laissées nues, à côté de bols imparfaits et de textiles en l",
+    "image": "/images/lookbook/atelier-ceramique-wabi-sabi-chene-blond-gres-brut-et-enduit-sable-2026-12-16.webp",
+    "produits": [
+      {
+        "nom": "5 Drawer Solid Wood Dresser Chest with Decorative Panel Design, Modern Asian Style Storage Cabinet for Bedroom, Living Room, Entryway, Walnut Finish",
+        "asin": "B0GWMXNXGM",
+        "verifiedAt": "2026-12-16T18:31:23.341940+00:00",
+        "sourceUrl": "https://www.amazon.fr/dp/B0GWMXNXGM"
+      },
+      {
+        "nom": "Wall Textured Paint, Cover up Wall Surface Defects (White)",
+        "asin": "B0G35J5YTR",
+        "verifiedAt": "2026-12-16T18:31:23.341940+00:00",
+        "sourceUrl": "https://www.amazon.fr/dp/B0G35J5YTR"
+      },
+      {
+        "nom": "Wabi Sabi Rusty Vintage Vase, 6.3\" Tall Wabi Sabi Decor Rustic Farmhouse Pottery Vase for Centerpiece, Textured Pottery Flower Vases for Home Decorative, Table,",
+        "asin": "B0FFGQDKXQ",
+        "verifiedAt": "2026-12-16T18:31:23.341940+00:00",
+        "sourceUrl": "https://www.amazon.fr/dp/B0FFGQDKXQ"
+      },
+      {
+        "nom": "Linen Hanging Lamp Shades Oval Can replace Paper Lantern,20INCH,White Beige",
+        "asin": "B0FZT9WNZ8",
+        "verifiedAt": "2026-12-16T18:31:23.341940+00:00",
+        "sourceUrl": "https://www.amazon.fr/dp/B0FZT9WNZ8"
+      }
+    ],
+    "publishedAt": "2026-12-16T18:31:23.341940+00:00"
   }
 ]
