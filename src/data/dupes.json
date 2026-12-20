@@ -9,7 +9,10 @@
     "dupe": {
       "nom": "Fifine AM8 blanc",
       "prix": "69 €",
-      "asin": "B0C74G9RLH"
+      "asin": "B0C74G9RLH",
+      "productStatus": "available",
+      "stars": 4.5,
+      "avis": 12716
     },
     "gain": "210 €"
   },
@@ -23,7 +26,10 @@
     "dupe": {
       "nom": "Chaise gaming rose ergonomique Dowinx",
       "prix": "199 €",
-      "asin": "B0CG6TN45R"
+      "asin": "B0CG6TN45R",
+      "productStatus": "available",
+      "stars": 4.1,
+      "avis": 4814
     },
     "gain": "350 €"
   },
@@ -46,7 +52,10 @@
     "original": {
       "nom": "Elgato Stream Deck + (blanc)",
       "prix": "249 €",
-      "asin": "B0BJL8SJ59"
+      "asin": "B0BJL8SJ59",
+      "productStatus": "available",
+      "stars": 4.6,
+      "avis": 4795
     },
     "dupe": {
       "nom": "Elgato Stream Deck Mini",
@@ -99,5 +108,24 @@
       "avis": 22163
     },
     "gain": "66.83 €"
+  },
+  {
+    "titre": "Audio-Technica AT2020USB-X Cardioid Condenser USB Microphone / SAMSON Go Mic Portable USB Condenser Microphone for Video Confere",
+    "publishedAt": "2026-12-20T11:45:04.358447+00:00",
+    "original": {
+      "nom": "Audio-Technica AT2020USB-X Cardioid Condenser USB Microphone",
+      "asin": "B0B823S1NR",
+      "verifiedAt": "2026-12-20T11:45:04.358447+00:00",
+      "sourceUrl": "https://www.amazon.fr/dp/B0B823S1NR",
+      "prix": "139.75 €"
+    },
+    "dupe": {
+      "nom": "SAMSON Go Mic Portable USB Condenser Microphone for Video Conferencing",
+      "asin": "B001R76D42",
+      "verifiedAt": "2026-12-20T11:45:04.358447+00:00",
+      "sourceUrl": "https://www.amazon.fr/dp/B001R76D42",
+      "prix": "65.64 €"
+    },
+    "gain": "74.11 €"
   }
 ]

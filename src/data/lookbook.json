@@ -74,11 +74,17 @@
     "produits": [
       {
         "nom": "Razer Kraken Kitty V2 Quartz",
-        "asin": "B0CCF7M8SG"
+        "asin": "B0CCF7M8SG",
+        "productStatus": "available",
+        "stars": 4.4,
+        "avis": 1081
       },
       {
         "nom": "Chaise gaming rose ergonomique Dowinx",
-        "asin": "B0CG6TN45R"
+        "asin": "B0CG6TN45R",
+        "productStatus": "available",
+        "stars": 4.1,
+        "avis": 4814
       },
       {
         "nom": "Tapis de souris XXL pastel",
@@ -93,7 +99,10 @@
     "produits": [
       {
         "nom": "Lampe à lave Mathmos Astro",
-        "asin": "B0C5S8GN55"
+        "asin": "B0C5S8GN55",
+        "productStatus": "available",
+        "stars": 3.8,
+        "avis": 2104
       },
       {
         "nom": "Govee Projecteur d'étoiles Galaxy H6199",
@@ -120,7 +129,10 @@
       },
       {
         "nom": "Elgato Stream Deck + (blanc)",
-        "asin": "B0BJL8SJ59"
+        "asin": "B0BJL8SJ59",
+        "productStatus": "available",
+        "stars": 4.6,
+        "avis": 4795
       }
     ],
     "image": "/images/lookbook/chair.webp"
@@ -141,7 +153,10 @@
         "nom": "3 Inch Terracotta Pots with Saucer-20 Pack，Cactus Terra Cotta Flower Pot with Drainage，Succulent Nursery Clay Pots Great for Plants,DIY Crafts, Wedding Favor",
         "asin": "B0BL6KP1DC",
         "verifiedAt": "2026-11-04T16:58:52.396091+00:00",
-        "sourceUrl": "https://www.amazon.fr/dp/B0BL6KP1DC"
+        "sourceUrl": "https://www.amazon.fr/dp/B0BL6KP1DC",
+        "productStatus": "available",
+        "stars": 4.6,
+        "avis": 535
       },
       {
         "nom": "Artificial Bird of Paradise Plant 28inch, Faux Strelitzia Fake Tropical Tree with 18 Giant Banana-Like Leaves in Weighted Pot, Indoor Floor Palm for Living Room",
@@ -201,7 +216,10 @@
         "nom": "Globe Electric 62000010 32\" Multi-Joint Desk Lamp with Metal Clamp, Matte Brass, White Accents, On/Off Rotary Switch on Shade, Partially Adjustable Swing Arm, H",
         "asin": "B0CKTSW6ZJ",
         "verifiedAt": "2026-11-18T16:52:32.296462+00:00",
-        "sourceUrl": "https://www.amazon.fr/dp/B0CKTSW6ZJ"
+        "sourceUrl": "https://www.amazon.fr/dp/B0CKTSW6ZJ",
+        "productStatus": "available",
+        "stars": 4.3,
+        "avis": 246
       },
       {
         "nom": "Antique Sepia Palace River Landscape Wallpaper Peel and Stick",
@@ -213,7 +231,10 @@
         "nom": "Real Leather Desk Mat Set (32x16) Large Desk Cover Desk Blotter Protector Computer Gaming Mouse Pad Table Laptop Office Desktop Accessories - Antique",
         "asin": "B0BKTZGQ41",
         "verifiedAt": "2026-11-18T16:52:32.296462+00:00",
-        "sourceUrl": "https://www.amazon.fr/dp/B0BKTZGQ41"
+        "sourceUrl": "https://www.amazon.fr/dp/B0BKTZGQ41",
+        "productStatus": "available",
+        "stars": 4.7,
+        "avis": 939
       },
       {
         "nom": "5 Tier Bookcase, Solid Wood Bookshelf Rustic Vintage Industrial Etagere Bookcase, Metal and Wood Free Vintage Bookshelf, Retro Brown (5-Tiers)",
@@ -315,7 +336,10 @@
         "nom": "Soaoo 4 Pack Acrylic Small Floating Shelves Neon Acrylic Floating Shelf",
         "asin": "B0CJ93K7R8",
         "verifiedAt": "2026-12-09T22:57:43.651081+00:00",
-        "sourceUrl": "https://www.amazon.fr/dp/B0CJ93K7R8"
+        "sourceUrl": "https://www.amazon.fr/dp/B0CJ93K7R8",
+        "productStatus": "available",
+        "stars": 4.6,
+        "avis": 59
       },
       {
         "nom": "8x10 Terracotta Rust Earth Tone Vintage Boho Oriental Washable Area Rug OEKO-TEX STANDARD 100",

@@ -15,7 +15,10 @@
         "avis": 12274,
         "dupe": {
           "nom": "Fifine AM8 blanc",
-          "asin": "B0C74G9RLH"
+          "asin": "B0C74G9RLH",
+          "productStatus": "available",
+          "stars": 4.5,
+          "avis": 12716
         },
         "asin": "B0002E4Z8M",
         "productStatus": "available",
@@ -112,15 +115,20 @@
         "avis": "Casque broadcast, confort sur de longues sessions.",
         "dupe": {
           "nom": "HyperX Cloud Stinger 2 Core",
-          "asin": "B0BCFKG49M"
+          "asin": "B0BCFKG49M",
+          "productStatus": "available",
+          "stars": 4.3,
+          "avis": 8210
         },
         "asin": "B0CYSWTLZY"
       },
       {
         "cat": "Périphériques",
         "nom": "Elgato Stream Deck +",
-        "avis": "Le pilotage du live du bout des doigts.",
-        "asin": "B0BJL8SJ59"
+        "avis": 4795,
+        "asin": "B0BJL8SJ59",
+        "productStatus": "available",
+        "stars": 4.6
       }
     ],
     "image": "/images/streamers/squeezie.webp",
@@ -235,8 +243,10 @@
       {
         "cat": "Périphériques",
         "nom": "Logitech G Pro Wireless",
-        "avis": "Sobre, précise, sans fil.",
-        "asin": "B0CJ4TPLRM"
+        "avis": 536,
+        "asin": "B0CJ4TPLRM",
+        "productStatus": "available",
+        "stars": 4.6
       },
       {
         "cat": "PC & Image",
@@ -333,8 +343,10 @@
       {
         "cat": "PC & Image",
         "nom": "Logitech Brio",
-        "avis": "La webcam simple et efficace.",
-        "asin": "B0BXGFFSL1"
+        "avis": 8444,
+        "asin": "B0BXGFFSL1",
+        "productStatus": "available",
+        "stars": 4.4
       },
       {
         "cat": "Éclairage",
@@ -602,8 +614,10 @@
       {
         "cat": "Audio",
         "nom": "Shure SM7B",
-        "avis": "Micro dynamique très propre et chaleureux, mais il exige un gain conséquent (donc un préampli type Cloudlifter) pour être exploité correctement.",
-        "asin": "B0CCSVYWMH"
+        "avis": 1049,
+        "asin": "B0CCSVYWMH",
+        "productStatus": "available",
+        "stars": 4.4
       },
       {
         "cat": "Périphériques",

@@ -77,7 +77,10 @@
     "cat": "lumieres",
     "prix": "≈ 22 €",
     "desc": "Le coucher de soleil permanent pour fond vidéo.",
-    "badge": "TikTok Trend"
+    "badge": "TikTok Trend",
+    "productStatus": "available",
+    "stars": 4.3,
+    "avis": 2120
   },
   {
     "nom": "Rose Flower Neon Lights,LED Rose Flower Neon Signs for Wall ",
@@ -123,7 +126,7 @@
     "badge": "Tendance",
     "productStatus": "available",
     "stars": 4.3,
-    "avis": 883
+    "avis": 891
   },
   {
     "nom": "Retro Wall Phone Decor, Vintage Rotary Telephone Decorative ",
@@ -151,7 +154,10 @@
     "asin": "B0CG4NKPMY",
     "cat": "lumieres",
     "prix": "≈ 25 €",
-    "desc": ""
+    "desc": "",
+    "productStatus": "available",
+    "stars": 4.2,
+    "avis": 845
   },
   {
     "nom": "Lifeella City Night Window Tapestry, Cyberpunk Skyscraper Wa",
@@ -207,7 +213,10 @@
     "asin": "B0BFVT6L9S",
     "cat": "lumieres",
     "prix": "≈ 25 €",
-    "desc": ""
+    "desc": "",
+    "productStatus": "available",
+    "stars": 4,
+    "avis": 2
   },
   {
     "nom": "Astronaut Galaxy Projector for Bedroom Decor Birthday Gifts ",
@@ -509,7 +518,10 @@
     "asin": "B0CLV5M9TF",
     "cat": "kawaii",
     "prix": "≈ 15 €",
-    "desc": ""
+    "desc": "",
+    "productStatus": "available",
+    "stars": 4.4,
+    "avis": 452
   },
   {
     "nom": "Rytinazzz Silicone Night Light for Kids, 50H Long Battery Mu",
@@ -554,7 +566,10 @@
     "asin": "B0BKZDZ63C",
     "cat": "gadgets-y2k",
     "prix": "≈ 45 €",
-    "desc": ""
+    "desc": "",
+    "productStatus": "available",
+    "stars": 4.2,
+    "avis": 529
   },
   {
     "nom": "Opis Technology 60s Cable Retro Rotary Landline Desk Phone, ",
@@ -722,7 +737,10 @@
     "asin": "B0C759RH18",
     "cat": "gadgets-y2k",
     "prix": "≈ 45 €",
-    "desc": ""
+    "desc": "",
+    "productStatus": "available",
+    "stars": 4.7,
+    "avis": 767
   },
   {
     "nom": "Keepo Peg Board Wall Organizer – Plastic Pegboard Panels, Mo",
@@ -770,7 +788,10 @@
     "asin": "B0C2Z6P3BQ",
     "cat": "rangement",
     "prix": "≈ 20 €",
-    "desc": ""
+    "desc": "",
+    "productStatus": "available",
+    "stars": 4.5,
+    "avis": 1619
   },
   {
     "nom": "KDD Dual Headphone Stand for Desk - Rotatable Headset Hanger",
@@ -863,7 +884,10 @@
     "asin": "B0BJ23F39G",
     "cat": "rangement",
     "prix": "≈ 20 €",
-    "desc": ""
+    "desc": "",
+    "productStatus": "available",
+    "stars": 4.6,
+    "avis": 616
   },
   {
     "nom": "Pink Coquette Bow Floral Storage Bins, French Country Rustic",
@@ -922,5 +946,49 @@
     "prix": "35.99 €",
     "image": "/images/products/B0GQVBL5LR.webp",
     "publishedAt": "2026-12-07T13:57:43.080114+00:00"
+  },
+  {
+    "nom": "LED Desk Lamp with Clamp, Clip on Lights for Home Office, Black Global Recycled Standard Global Recycled Standard Global Recycled Standard",
+    "asin": "B0BB5ZBT42",
+    "verifiedAt": "2026-12-20T11:45:04.358447+00:00",
+    "sourceUrl": "https://www.amazon.fr/dp/B0BB5ZBT42",
+    "cat": "lumieres",
+    "desc": "Ambiance atelier, lignes fines et métal noir.",
+    "prix": "15.92 €",
+    "image": "/images/products/B0BB5ZBT42.webp",
+    "publishedAt": "2026-12-20T11:45:04.358447+00:00"
+  },
+  {
+    "nom": "LED Desk Lamp with USB Ports,Touch Reading  book Light for Home Office",
+    "asin": "B08923SXXP",
+    "verifiedAt": "2026-12-20T11:45:04.358447+00:00",
+    "sourceUrl": "https://www.amazon.fr/dp/B08923SXXP",
+    "cat": "lumieres",
+    "desc": "Lumière compacte et moderne pour coin streaming.",
+    "prix": "19.99 €",
+    "image": "/images/products/B08923SXXP.webp",
+    "publishedAt": "2026-12-20T11:45:04.358447+00:00"
+  },
+  {
+    "nom": "7 Inch Desk Goose -Desk Goose 7 Inches for Office & Home,Gift for Friends and Family",
+    "asin": "B0FRGFPNYL",
+    "verifiedAt": "2026-12-20T11:45:04.358447+00:00",
+    "sourceUrl": "https://www.amazon.fr/dp/B0FRGFPNYL",
+    "cat": "kawaii",
+    "desc": "Petit accent ludique et mignon sur le bureau.",
+    "prix": "24.99 €",
+    "image": "/images/products/B0FRGFPNYL.webp",
+    "publishedAt": "2026-12-20T11:45:04.358447+00:00"
+  },
+  {
+    "nom": "Pen Holder for Desk, 360°Rotating Pencil Pen Holder,Pen Organizer with 6 Slots, Large-capacity Desk Organizer,Office, School, Home Use (Pink)",
+    "asin": "B0DPF82D7V",
+    "verifiedAt": "2026-12-20T11:45:04.358447+00:00",
+    "sourceUrl": "https://www.amazon.fr/dp/B0DPF82D7V",
+    "cat": "kawaii",
+    "desc": "Forme douce et décorative, esprit doux et pastel.",
+    "prix": "9.99 €",
+    "image": "/images/products/B0DPF82D7V.webp",
+    "publishedAt": "2026-12-20T11:45:04.358447+00:00"
   }
 ]
