@@ -382,5 +382,38 @@
       }
     ],
     "publishedAt": "2026-12-16T18:31:23.341940+00:00"
+  },
+  {
+    "id": "chambre-noire-argentique-rouge-profond-acier-emaille-et-papier-photo-2026-12-23",
+    "titre": "Chambre noire argentique : rouge profond, acier émaillé et papier photo",
+    "description": "Une atmosphère de laboratoire photographique plongée dans une pénombre rouge, avec des surfaces en acier émaillé noir, des bacs rectangulaires alignés, des pinces à linge en bois et des feuilles de papier photo épinglées sur un fil. Le bureau mêle un plateau sombre patiné, une lampe rouge diffuse, des étagères de classeurs métalliques et de boîtes ",
+    "image": "/images/lookbook/chambre-noire-argentique-rouge-profond-acier-emaille-et-papier-photo-2026-12-23.webp",
+    "produits": [
+      {
+        "nom": "Red Night Light, 2-in-1 Sleep Aid Lamp, Deep Relaxation",
+        "asin": "B0GTD4TPDD",
+        "verifiedAt": "2026-12-23T15:23:22.616293+00:00",
+        "sourceUrl": "https://www.amazon.fr/dp/B0GTD4TPDD"
+      },
+      {
+        "nom": "13x15 Darkroom Print Film Developing Photo Tray Set with Developing Tong",
+        "asin": "B0FR592FZ5",
+        "verifiedAt": "2026-12-23T15:23:22.616293+00:00",
+        "sourceUrl": "https://www.amazon.fr/dp/B0FR592FZ5"
+      },
+      {
+        "nom": "Black Backdrop Curtains for Wedding Parties, 10x10FT Wrinkle Free Photo Backdrop Curtains for Wedding Birthday Party Baby Shower, Fabric Drape with Rod Pockets ",
+        "asin": "B0F293WBSR",
+        "verifiedAt": "2026-12-23T15:23:22.616293+00:00",
+        "sourceUrl": "https://www.amazon.fr/dp/B0F293WBSR"
+      },
+      {
+        "nom": "DECORA Sturdy 1 Inch Mini Wooden Craft Clothespins 100pcs",
+        "asin": "B01FVZSVHC",
+        "verifiedAt": "2026-12-23T15:23:22.616293+00:00",
+        "sourceUrl": "https://www.amazon.fr/dp/B01FVZSVHC"
+      }
+    ],
+    "publishedAt": "2026-12-23T15:23:22.616293+00:00"
   }
 ]
