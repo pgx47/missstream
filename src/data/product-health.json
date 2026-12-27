@@ -1,5 +1,5 @@
 {
-  "cursor": 120,
+  "cursor": 160,
   "products": {
     "B0002E4Z8M": {
       "status": "available",
@@ -953,24 +953,25 @@
       "status": "available",
       "nom": "LAVA® - Lava Lamp 2125, yellow wax, purple liquid, silver base and cap, original LAVA® brand motion lamp, 14.5 inches",
       "stars": 3.6,
-      "avis": 528,
-      "checkedAt": "2026-12-20T11:41:37.259906+00:00",
-      "lastAttemptAt": "2026-12-20T11:41:37.259906+00:00",
+      "avis": 535,
+      "price": 39.99,
+      "checkedAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptAt": "2026-12-27T12:43:31.003647+00:00",
       "lastAttemptStatus": "available"
     },
     "B0CKTSW6ZJ": {
       "status": "available",
       "nom": "Globe Electric 62000010 32\" Multi-Joint Desk Lamp with Metal Clamp, Matte Brass, White Accents, On/Off Rotary Switch on Shade, Partially Adjustable Swing Arm, Home Décor, Office Accessory",
       "stars": 4.3,
-      "avis": 246,
-      "price": 43.99,
-      "checkedAt": "2026-12-20T11:41:37.259906+00:00",
-      "lastAttemptAt": "2026-12-20T11:41:37.259906+00:00",
+      "avis": 256,
+      "price": 41.24,
+      "checkedAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptAt": "2026-12-27T12:43:31.003647+00:00",
       "lastAttemptStatus": "available"
     },
     "B0CLC5XJ2K": {
       "status": "unknown",
-      "lastAttemptAt": "2026-12-20T11:41:37.259906+00:00",
+      "lastAttemptAt": "2026-12-27T12:43:31.003647+00:00",
       "lastAttemptStatus": "unknown"
     },
     "B0CLD4T2Z6": {
@@ -978,35 +979,344 @@
       "nom": "FIFINE Gaming XLR/USB Microphone and Mic Stand Bundle,RGB Dynamic Mic with Mute Button,Volume Control, Low Profile Boom Arm Kit with Cable Management for Recording Video Creation (AM8W+BM88W)",
       "stars": 4.8,
       "avis": 10,
-      "price": 90.84,
-      "checkedAt": "2026-12-20T11:41:37.259906+00:00",
-      "lastAttemptAt": "2026-12-20T11:41:37.259906+00:00",
+      "checkedAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptAt": "2026-12-27T12:43:31.003647+00:00",
       "lastAttemptStatus": "available"
     },
     "B0CLV5M9TF": {
       "status": "available",
       "nom": "Orange Mushroom Lamp, Mid Century Modern Table Lamp for Bedroom, Minimalist Mushroom Decor Bedside Small Lamps, 2700K(Bulb Included, Plug Powered)",
-      "stars": 4.4,
-      "avis": 452,
-      "price": 33.76,
-      "checkedAt": "2026-12-20T11:41:37.259906+00:00",
-      "lastAttemptAt": "2026-12-20T11:41:37.259906+00:00",
+      "stars": 4.3,
+      "avis": 456,
+      "price": 32.39,
+      "checkedAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptAt": "2026-12-27T12:43:31.003647+00:00",
       "lastAttemptStatus": "available"
     },
     "B0CMTQPWQ8": {
       "status": "available",
       "nom": "Razer Seiren V3 Mini USB Microphone, Supercardioid Condenser Mic, Black ECOLOGO ECOLOGO",
       "stars": 4.6,
-      "avis": 2045,
-      "price": 48.99,
-      "checkedAt": "2026-12-20T11:41:37.259906+00:00",
-      "lastAttemptAt": "2026-12-20T11:41:37.259906+00:00",
+      "avis": 2078,
+      "price": 45.93,
+      "checkedAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptAt": "2026-12-27T12:43:31.003647+00:00",
       "lastAttemptStatus": "available"
     },
     "B0CMWJSQMB": {
       "status": "unknown",
-      "lastAttemptAt": "2026-12-20T11:41:37.259906+00:00",
+      "lastAttemptAt": "2026-12-27T12:43:31.003647+00:00",
       "lastAttemptStatus": "unknown"
+    },
+    "B0CN48X6SL": {
+      "status": "unknown",
+      "lastAttemptAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptStatus": "unknown"
+    },
+    "B0CN6HGXJ3": {
+      "status": "available",
+      "nom": "80PCS Cable Ties Reusable 6 Candy Colors Cord Ties for Electronic in 3 Size",
+      "stars": 4.7,
+      "avis": 1907,
+      "price": 8.43,
+      "checkedAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B0CPFWXMBL": {
+      "status": "available",
+      "nom": "Elgato 4K X Capture Card, for Streaming, 4K144 Ultra-Low Latency",
+      "stars": 4.5,
+      "avis": 1290,
+      "price": 234.36,
+      "checkedAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B0CR14LGX6": {
+      "status": "available",
+      "nom": "Keychron V1 Max QMK Wireless Mechanical Keyboard, 75% Layout Custom Knob",
+      "stars": 4.4,
+      "avis": 73,
+      "checkedAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B0CRBJJ6W4": {
+      "status": "available",
+      "nom": "FOSA Flip Desk Clock, Black",
+      "stars": 4.6,
+      "avis": 98,
+      "price": 52.49,
+      "checkedAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B0CT6DFXRH": {
+      "status": "available",
+      "nom": "Razer Seiren V3 Mini USB Microphone, Supercardioid Condenser Mic, White",
+      "stars": 4.6,
+      "avis": 2078,
+      "price": 45.94,
+      "checkedAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B0CT6G556J": {
+      "status": "available",
+      "nom": "Razer Seiren V3 Mini USB Microphone, Supercardioid Condenser Mic, Pink",
+      "stars": 4.6,
+      "avis": 2078,
+      "price": 45.94,
+      "checkedAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B0CTH2648D": {
+      "status": "unknown",
+      "lastAttemptAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptStatus": "unknown"
+    },
+    "B0CTJ6GQGZ": {
+      "status": "available",
+      "nom": "Shure MV7+ USB-C & XLR Podcast Dynamic Microphone - White",
+      "stars": 4.7,
+      "avis": 407,
+      "price": 255.0,
+      "checkedAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B0CTJ7PVN1": {
+      "status": "available",
+      "nom": "Shure MV7+ USB-C & XLR Podcast Dynamic Microphone - Black",
+      "stars": 4.6,
+      "avis": 1250,
+      "price": 255.0,
+      "checkedAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B0CTJ8BSWN": {
+      "status": "available",
+      "nom": "Shure MV7+ USB-C & XLR Podcast Dynamic Mic with Stand - Black",
+      "stars": 4.8,
+      "avis": 741,
+      "price": 239.06,
+      "checkedAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B0CVY4566H": {
+      "status": "available",
+      "nom": "Elgato Stream Deck Neo, 8 Customizable Keys, 2 Touch Points",
+      "stars": 4.6,
+      "avis": 1464,
+      "price": 84.36,
+      "checkedAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B0CW9CR34F": {
+      "status": "available",
+      "nom": "Faux Sheepskin Small Area Rugs Seat Pad 24x35In Cloud Carpets Wool Foot Mat (White)",
+      "stars": 4.3,
+      "avis": 17,
+      "price": 18.99,
+      "checkedAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B0CYSWTLZY": {
+      "status": "available",
+      "nom": "beyerdynamic MMX 300 Pro Wired Closed-Back Gaming Headset, Condenser Mic",
+      "stars": 3.8,
+      "avis": 334,
+      "checkedAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B0CZ6XY78Y": {
+      "status": "available",
+      "nom": "OBSBOT Tiny 2 Lite 4K Webcam for PC, AI Tracking PTZ Streaming Camera",
+      "stars": 4.4,
+      "avis": 2210,
+      "price": 111.56,
+      "checkedAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B0D2K99LL6": {
+      "status": "available",
+      "nom": "Sunset Lamp Projection, Sunset Night Light Rainbow Projector 180° 16 Color Changing 4 Modes, Vlog, Photography, Decorative, Party Decor, Gift for Women(16 Color) (red) (red)",
+      "stars": 4.1,
+      "avis": 1821,
+      "price": 14.99,
+      "checkedAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B0D2XK7FVM": {
+      "status": "available",
+      "nom": "2 Packs Video Conference Lights for Zoom Meeting, Ring Light for Computer Recycled Claim Standard Blended",
+      "stars": 4.6,
+      "avis": 1351,
+      "price": 68.43,
+      "checkedAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B0D2XMLRL3": {
+      "status": "available",
+      "nom": "Zoom Lighting for Computer, Adjustable Desk Ring Light for Video Calls Recycled Claim Standard Blended",
+      "stars": 4.6,
+      "avis": 1351,
+      "price": 37.99,
+      "checkedAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B0D3JC9S9M": {
+      "status": "available",
+      "nom": "BenQ Zowie XL2566X+ 24.1 DyAc 2 400Hz Fast TN Gaming Monitor for Esports",
+      "stars": 4.4,
+      "avis": 121,
+      "checkedAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B0D4QF7G2D": {
+      "status": "available",
+      "nom": "Hzuaneri 6-Tier Bookshelf with 2 Hooks, Tall Narrow Bookshelf",
+      "stars": 4.5,
+      "avis": 911,
+      "price": 56.24,
+      "checkedAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B0D53TSRMV": {
+      "status": "available",
+      "nom": "RØDE Wireless ME Dual Set Wireless Microphone System with Charge Case",
+      "stars": 4.5,
+      "avis": 50,
+      "checkedAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B0D5VHJKLB": {
+      "status": "available",
+      "nom": "5 Tier Bookcase, Solid Wood Bookshelf Rustic Vintage Industrial Etagere Bookcase, Metal and Wood Free Vintage Bookshelf, Retro Brown (5-Tiers)",
+      "stars": 4.7,
+      "avis": 82,
+      "price": 203.43,
+      "checkedAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B0D78WHLZK": {
+      "status": "available",
+      "nom": "Silicone Night Light for Kids, 50H Long Battery Mushroom Lamp, Gift for Kids, Cute Bedside Light for Girls Room, Rechargeable Tap Control",
+      "stars": 4.7,
+      "avis": 1130,
+      "price": 16.99,
+      "checkedAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B0D7QCQL9X": {
+      "status": "available",
+      "nom": "8x10 Terracotta Rust Earth Tone Vintage Boho Oriental Washable Area Rug OEKO-TEX STANDARD 100",
+      "stars": 4.4,
+      "avis": 663,
+      "price": 104.13,
+      "checkedAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B0D81KDVJQ": {
+      "status": "available",
+      "nom": "Shure SM4 XLR Studio Condenser Microphone Kit for Recording",
+      "stars": 4.7,
+      "avis": 243,
+      "price": 249.0,
+      "checkedAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B0D8PLLC4R": {
+      "status": "available",
+      "nom": "Rose Flower Neon Lights,LED Rose Flower Neon Signs for Wall Decor, Neon Light Sign Neon Room Decor,USB Night Lights for Bedrooms, Shops,Florists, Bars, Parties, Wedding, Holiday Gifts(14.2*10.9in)",
+      "stars": 4,
+      "avis": 34,
+      "price": 34.68,
+      "checkedAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B0D927BQQT": {
+      "status": "available",
+      "nom": "Hollyland Lark M2 Wireless Lavalier Microphone for iPhone/Android/Camera/PC/Laptop with Lightning/USB-C/Plug, 48KHz 24Bit, 1000ft Range, Noise Cancellation, 30H Battery for Video Recording, Streaming",
+      "stars": 4.8,
+      "avis": 9150,
+      "checkedAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B0D9LXG8LH": {
+      "status": "available",
+      "nom": "RØDE PodMic USB Dynamic Broadcast Microphone with XLR and USB Connectivity",
+      "stars": 4.5,
+      "avis": 169,
+      "price": 209.0,
+      "checkedAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B0D9R7Q449": {
+      "status": "available",
+      "nom": "LG 27US500-W 27-inch Ultrafine IPS 4K UHD 60Hz HDR10 HDMI Computer Monitor",
+      "stars": 4.3,
+      "avis": 552,
+      "price": 196.86,
+      "checkedAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B0DC63991M": {
+      "status": "unknown",
+      "lastAttemptAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptStatus": "unknown"
+    },
+    "B0DDTGY8FG": {
+      "status": "available",
+      "nom": "Insta360 Link 2C, 4K Webcam for PC/Mac, Meeting, Streaming, Gaming ClimatePartner Verified",
+      "stars": 4.5,
+      "avis": 1432,
+      "price": 99.99,
+      "checkedAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B0DDTH3HX8": {
+      "status": "available",
+      "nom": "Insta360 Link 2, 4K Webcam for PC/Mac, AI Tracking, Meeting, Streaming ClimatePartner Verified",
+      "stars": 4.6,
+      "avis": 1634,
+      "price": 140.61,
+      "checkedAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptStatus": "available"
+    },
+    "B0DFB68C3C": {
+      "status": "available",
+      "nom": "Black Bedroom Dresser, Tall Chests of Drawers with 7 Fabric Bins",
+      "stars": 4.4,
+      "avis": 3543,
+      "price": 56.24,
+      "checkedAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptAt": "2026-12-27T12:43:31.003647+00:00",
+      "lastAttemptStatus": "available"
     }
   }
 }

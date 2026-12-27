@@ -56,7 +56,10 @@
       },
       {
         "nom": "Shure MV7+ blanc",
-        "asin": "B0CTJ6GQGZ"
+        "asin": "B0CTJ6GQGZ",
+        "productStatus": "available",
+        "stars": 4.7,
+        "avis": 407
       },
       {
         "nom": "Elgato Key Light Mini",
@@ -219,7 +222,7 @@
         "sourceUrl": "https://www.amazon.fr/dp/B0CKTSW6ZJ",
         "productStatus": "available",
         "stars": 4.3,
-        "avis": 246
+        "avis": 256
       },
       {
         "nom": "Antique Sepia Palace River Landscape Wallpaper Peel and Stick",
@@ -240,7 +243,10 @@
         "nom": "5 Tier Bookcase, Solid Wood Bookshelf Rustic Vintage Industrial Etagere Bookcase, Metal and Wood Free Vintage Bookshelf, Retro Brown (5-Tiers)",
         "asin": "B0D5VHJKLB",
         "verifiedAt": "2026-11-18T16:52:32.296462+00:00",
-        "sourceUrl": "https://www.amazon.fr/dp/B0D5VHJKLB"
+        "sourceUrl": "https://www.amazon.fr/dp/B0D5VHJKLB",
+        "productStatus": "available",
+        "stars": 4.7,
+        "avis": 82
       }
     ],
     "publishedAt": "2026-11-18T16:52:32.296462+00:00"
@@ -297,7 +303,10 @@
         "nom": "Black Bedroom Dresser, Tall Chests of Drawers with 7 Fabric Bins",
         "asin": "B0DFB68C3C",
         "verifiedAt": "2026-12-03T09:39:10.335582+00:00",
-        "sourceUrl": "https://www.amazon.fr/dp/B0DFB68C3C"
+        "sourceUrl": "https://www.amazon.fr/dp/B0DFB68C3C",
+        "productStatus": "available",
+        "stars": 4.4,
+        "avis": 3543
       },
       {
         "nom": "Picmondoo Diamond Art Half Moon Light with Phone Holder",
@@ -345,7 +354,10 @@
         "nom": "8x10 Terracotta Rust Earth Tone Vintage Boho Oriental Washable Area Rug OEKO-TEX STANDARD 100",
         "asin": "B0D7QCQL9X",
         "verifiedAt": "2026-12-09T22:57:43.651081+00:00",
-        "sourceUrl": "https://www.amazon.fr/dp/B0D7QCQL9X"
+        "sourceUrl": "https://www.amazon.fr/dp/B0D7QCQL9X",
+        "productStatus": "available",
+        "stars": 4.4,
+        "avis": 663
       }
     ],
     "publishedAt": "2026-12-09T22:57:43.651081+00:00"

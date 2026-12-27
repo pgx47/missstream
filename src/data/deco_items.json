@@ -87,7 +87,10 @@
     "asin": "B0D8PLLC4R",
     "cat": "lumieres",
     "prix": "≈ 20 €",
-    "desc": "Néon cœur pour personnaliser le mur."
+    "desc": "Néon cœur pour personnaliser le mur.",
+    "productStatus": "available",
+    "stars": 4,
+    "avis": 34
   },
   {
     "nom": "Bedroom Glass Mushroom Lamp, Orange",
@@ -147,7 +150,10 @@
     "asin": "B0D2K99LL6",
     "cat": "lumieres",
     "prix": "≈ 25 €",
-    "desc": ""
+    "desc": "",
+    "productStatus": "available",
+    "stars": 4.1,
+    "avis": 1821
   },
   {
     "nom": "Spacenight Sunset Lamp Projector Multi-Color Multi-Mode, Dim",
@@ -462,7 +468,10 @@
     "asin": "B0CW9CR34F",
     "cat": "kawaii",
     "prix": "≈ 15 €",
-    "desc": ""
+    "desc": "",
+    "productStatus": "available",
+    "stars": 4.3,
+    "avis": 17
   },
   {
     "nom": "Woolous Cloud Rug Pack of 2 - Fluffy Shaggy Faux Sheepskin W",
@@ -520,15 +529,18 @@
     "prix": "≈ 15 €",
     "desc": "",
     "productStatus": "available",
-    "stars": 4.4,
-    "avis": 452
+    "stars": 4.3,
+    "avis": 456
   },
   {
     "nom": "Rytinazzz Silicone Night Light for Kids, 50H Long Battery Mu",
     "asin": "B0D78WHLZK",
     "cat": "kawaii",
     "prix": "≈ 15 €",
-    "desc": ""
+    "desc": "",
+    "productStatus": "available",
+    "stars": 4.7,
+    "avis": 1130
   },
   {
     "nom": "100pcs Sanrio Cartoon Stickers, Kawaii Hello Kitty Kuromi My",
@@ -641,7 +653,10 @@
     "asin": "B0CRBJJ6W4",
     "cat": "gadgets-y2k",
     "prix": "≈ 45 €",
-    "desc": ""
+    "desc": "",
+    "productStatus": "available",
+    "stars": 4.6,
+    "avis": 98
   },
   {
     "nom": "Vintage Manual Typewriter with Ribbon | Mechanical Writing M",
@@ -934,7 +949,10 @@
     "desc": "Range les câbles avec une finition douce et discrète.",
     "prix": "8.33 €",
     "image": "/images/products/B0CN6HGXJ3.webp",
-    "publishedAt": "2026-12-07T13:57:43.080114+00:00"
+    "publishedAt": "2026-12-07T13:57:43.080114+00:00",
+    "productStatus": "available",
+    "stars": 4.7,
+    "avis": 1907
   },
   {
     "nom": "QFX Portable Bluetooth Cassette Tape Player Recorder, RETRO-1980",
@@ -990,5 +1008,49 @@
     "prix": "9.99 €",
     "image": "/images/products/B0DPF82D7V.webp",
     "publishedAt": "2026-12-20T11:45:04.358447+00:00"
+  },
+  {
+    "nom": "On Air Neon Sign for Wall Decor, Lighted Recording Light Sign, Dimmable Live On Air LED Sign for Streamers Podcasters Radio Bedroom Studio Gaming Recording Stud",
+    "asin": "B0HFQYTXY2",
+    "verifiedAt": "2026-12-27T12:45:41.534970+00:00",
+    "sourceUrl": "https://www.amazon.fr/dp/B0HFQYTXY2",
+    "cat": "lumieres",
+    "desc": "Enseigne lumineuse façon plateau TV, touche rétro pour coin streaming.",
+    "prix": "24.36 €",
+    "image": "/images/products/B0HFQYTXY2.webp",
+    "publishedAt": "2026-12-27T12:45:41.534970+00:00"
+  },
+  {
+    "nom": "MJ PREMIER Battery Operated Lamp, Small Cordless Lamp with Timer, Yellow",
+    "asin": "B0G19BRVK3",
+    "verifiedAt": "2026-12-27T12:45:41.534970+00:00",
+    "sourceUrl": "https://www.amazon.fr/dp/B0G19BRVK3",
+    "cat": "lumieres",
+    "desc": "Globe ambré pour une lumière douce et un bureau cosy.",
+    "prix": "19.99 €",
+    "image": "/images/products/B0G19BRVK3.webp",
+    "publishedAt": "2026-12-27T12:45:41.534970+00:00"
+  },
+  {
+    "nom": "Miniature Resin Reading Frog Figurine with Pink Sofa",
+    "asin": "B0CM9838TL",
+    "verifiedAt": "2026-12-27T12:45:41.534970+00:00",
+    "sourceUrl": "https://www.amazon.fr/dp/B0CM9838TL",
+    "cat": "kawaii",
+    "desc": "Petite grenouille déco pour une étagère kawaii.",
+    "prix": "13.99 €",
+    "image": "/images/products/B0CM9838TL.webp",
+    "publishedAt": "2026-12-27T12:45:41.534970+00:00"
+  },
+  {
+    "nom": "48 Pack Magnets for Whiteboard, Black Magnetic Push Pins",
+    "asin": "B0BTLXSV2F",
+    "verifiedAt": "2026-12-27T12:45:41.534970+00:00",
+    "sourceUrl": "https://www.amazon.fr/dp/B0BTLXSV2F",
+    "cat": "kawaii",
+    "desc": "Aimants pastel pour égayer et organiser un tableau blanc.",
+    "prix": "13.12 €",
+    "image": "/images/products/B0BTLXSV2F.webp",
+    "publishedAt": "2026-12-27T12:45:41.534970+00:00"
   }
 ]

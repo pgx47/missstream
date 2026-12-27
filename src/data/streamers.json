@@ -43,11 +43,13 @@
         "cat": "PC & Image",
         "nom": "Elgato 4K X",
         "asin": "B0CPFWXMBL",
-        "avis": "Capture 4K 144fps sans compromis pour les streams pro.",
+        "avis": 1290,
         "dupe": {
           "nom": "AverMedia Live Gamer Mini",
           "asin": "B0F9FN7PYY"
-        }
+        },
+        "productStatus": "available",
+        "stars": 4.5
       },
       {
         "cat": "Audio",
@@ -94,7 +96,9 @@
         "cat": "Audio",
         "nom": "Shure MV7 blanc",
         "asin": "B0CTJ6GQGZ",
-        "avis": "Le SM7B accessible : branché en USB, ça marche direct."
+        "avis": 407,
+        "productStatus": "available",
+        "stars": 4.7
       },
       {
         "cat": "PC & Image",
@@ -112,7 +116,7 @@
       {
         "cat": "Audio",
         "nom": "Beyerdynamic MMX 300",
-        "avis": "Casque broadcast, confort sur de longues sessions.",
+        "avis": 334,
         "dupe": {
           "nom": "HyperX Cloud Stinger 2 Core",
           "asin": "B0BCFKG49M",
@@ -120,7 +124,9 @@
           "stars": 4.3,
           "avis": 8210
         },
-        "asin": "B0CYSWTLZY"
+        "asin": "B0CYSWTLZY",
+        "productStatus": "available",
+        "stars": 3.8
       },
       {
         "cat": "Périphériques",
@@ -567,8 +573,10 @@
       {
         "cat": "Audio",
         "nom": "Shure MV7",
-        "avis": "Micro USB/XLR très propre pour la voix, idéal pour un stream solo même si le rendu brut demande un léger traitement.",
-        "asin": "B0CTJ7PVN1"
+        "avis": 1250,
+        "asin": "B0CTJ7PVN1",
+        "productStatus": "available",
+        "stars": 4.6
       },
       {
         "cat": "Périphériques",
@@ -636,8 +644,10 @@
       {
         "cat": "PC & Image",
         "nom": "BenQ ZOWIE XL2566K",
-        "avis": "Moniteur 360 Hz taillé pour la compétition, fluidité imbattable mais couleurs et angles de vision clairement en retrait face à un IPS.",
-        "asin": "B0D3JC9S9M"
+        "avis": 121,
+        "asin": "B0D3JC9S9M",
+        "productStatus": "available",
+        "stars": 4.4
       },
       {
         "cat": "Éclairage",

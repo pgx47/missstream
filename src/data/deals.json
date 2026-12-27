@@ -57,7 +57,8 @@
     "note": null,
     "image": "/images/deals/products/B0D81KDVJQ.webp",
     "stars": 4.7,
-    "avis": 238
+    "avis": 243,
+    "productStatus": "available"
   },
   {
     "asin": "B0DXKY469R",
@@ -146,8 +147,9 @@
     "badge": "Promo en cours",
     "note": null,
     "image": "/images/deals/products/B0D2XK7FVM.webp",
-    "stars": 4.5,
-    "avis": 1331
+    "stars": 4.6,
+    "avis": 1351,
+    "productStatus": "available"
   },
   {
     "asin": "B0DC63991M",

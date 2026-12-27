@@ -55,7 +55,10 @@
       },
       {
         "nom": "Logitech Litra Glow",
-        "asin": "B0D2XMLRL3"
+        "asin": "B0D2XMLRL3",
+        "productStatus": "available",
+        "stars": 4.6,
+        "avis": 1351
       }
     ]
   },
@@ -67,7 +70,10 @@
     "items": [
       {
         "nom": "Shure MV7+ blanc",
-        "asin": "B0CTJ6GQGZ"
+        "asin": "B0CTJ6GQGZ",
+        "productStatus": "available",
+        "stars": 4.7,
+        "avis": 407
       },
       {
         "nom": "Elgato Facecam Pro",

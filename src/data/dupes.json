@@ -4,7 +4,10 @@
     "original": {
       "nom": "Shure MV7+ blanc",
       "prix": "279 €",
-      "asin": "B0CTJ6GQGZ"
+      "asin": "B0CTJ6GQGZ",
+      "productStatus": "available",
+      "stars": 4.7,
+      "avis": 407
     },
     "dupe": {
       "nom": "Fifine AM8 blanc",
@@ -80,7 +83,10 @@
     "dupe": {
       "nom": "Logitech Litra Glow",
       "prix": "59 €",
-      "asin": "B0D2XMLRL3"
+      "asin": "B0D2XMLRL3",
+      "productStatus": "available",
+      "stars": 4.6,
+      "avis": 1351
     },
     "gain": "40 €"
   },
@@ -127,5 +133,24 @@
       "prix": "65.64 €"
     },
     "gain": "74.11 €"
+  },
+  {
+    "titre": "Elgato Wave:3 MK.2 USB Condenser Microphone, DSP Effects / Razer Seiren Mini - USB Condenser Microphone for Streaming (Compa",
+    "publishedAt": "2026-12-27T12:45:41.534970+00:00",
+    "original": {
+      "nom": "Elgato Wave:3 MK.2 USB Condenser Microphone, DSP Effects",
+      "asin": "B0GGYLFHPS",
+      "verifiedAt": "2026-12-27T12:45:41.534970+00:00",
+      "sourceUrl": "https://www.amazon.fr/dp/B0GGYLFHPS",
+      "prix": "135.92 €"
+    },
+    "dupe": {
+      "nom": "Razer Seiren Mini - USB Condenser Microphone for Streaming (Compact with Supercardioid Polar Pattern, Tiltable Stand, Integrated Shock Absorber) Quartz Pink",
+      "asin": "B08GP28B4N",
+      "verifiedAt": "2026-12-27T12:45:41.534970+00:00",
+      "sourceUrl": "https://www.amazon.fr/dp/B08GP28B4N",
+      "prix": "56.20 €"
+    },
+    "gain": "79.72 €"
   }
 ]
