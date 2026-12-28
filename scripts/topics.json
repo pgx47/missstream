@@ -305,7 +305,9 @@
   {
     "keyword": "Elgato Facecam Pro vs Razer Kiyo Pro Ultra",
     "type": "vs",
-    "status": "pending"
+    "status": "done",
+    "vs_extra": "FORMAT DUEL OBLIGATOIRE : tableau comparatif point par point dès l'intro, sections 'X gagne si...' / 'Y gagne si...', verdict sans compromis final ('lequel acheter selon votre budget').",
+    "slug": "elgato-facecam-pro-vs-razer-kiyo-pro-ultra"
   },
   {
     "keyword": "Elgato 4K X vs AVerMedia Live Gamer Ultra pour capture",
