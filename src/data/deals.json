@@ -20,16 +20,6 @@
     "avis": 49
   },
   {
-    "asin": "B0FSPLLCGF",
-    "nom": "White Video Conference Lights for Zoom with Stand, 30 Modes, CRI 98 Recycled Claim Standard Blended",
-    "categorie": "Accessoires",
-    "badge": "Promo en cours",
-    "note": null,
-    "image": "/images/deals/products/B0FSPLLCGF.webp",
-    "stars": 4.5,
-    "avis": 686
-  },
-  {
     "asin": "B0G5X3ZSML",
     "nom": "mini 2 Wireless Lavalier Microphones for iPhone 16/17 & Android, AI Noise Cancellation, App Control, 30H Batte",
     "categorie": "Micros",
@@ -61,16 +51,6 @@
     "productStatus": "available"
   },
   {
-    "asin": "B0DXKY469R",
-    "nom": "FIFINE T669 White USB Recording Microphone Kit for Vocals, Voice-Over Global Recycled Standard Global Recycled",
-    "categorie": "Accessoires",
-    "badge": "Promo en cours",
-    "note": null,
-    "image": "/images/deals/products/B0DXKY469R.webp",
-    "stars": 4.5,
-    "avis": 65
-  },
-  {
     "asin": "B0FR8NPDPB",
     "nom": "FIFINE AM8PROTW Streaming Microphone Kit for Gaming, XLR/USB Dynamic Mic",
     "categorie": "Accessoires",
@@ -78,17 +58,7 @@
     "note": null,
     "image": "/images/deals/products/B0FR8NPDPB.webp",
     "stars": 4.5,
-    "avis": 97
-  },
-  {
-    "asin": "B0C46F13G9",
-    "nom": "MAONO DGM20S USB Microphone for PC with Clear Voice & Noise Reduction Global Recycled Standard Global Recycled",
-    "categorie": "Accessoires",
-    "badge": "Promo en cours",
-    "note": null,
-    "image": "/images/deals/products/B0C46F13G9.webp",
-    "stars": 4.5,
-    "avis": 6407
+    "avis": 106
   },
   {
     "asin": "B0GTRKBX6Y",
@@ -138,7 +108,7 @@
     "note": null,
     "image": "/images/deals/products/B0H36F7JM7.webp",
     "stars": 4.6,
-    "avis": 23
+    "avis": 26
   },
   {
     "asin": "B0D2XK7FVM",
@@ -168,8 +138,8 @@
     "badge": "Promo en cours",
     "note": null,
     "image": "/images/deals/products/B0FS623RXF.webp",
-    "stars": 4.4,
-    "avis": 377
+    "stars": 4.3,
+    "avis": 389
   },
   {
     "asin": "B09V12PT9H",
@@ -200,5 +170,35 @@
     "image": "/images/deals/products/B0GV8XPQ3P.webp",
     "stars": 4.9,
     "avis": 44
+  },
+  {
+    "asin": "B0CB5HJXBM",
+    "nom": "FIFINE AmpliGame AM8TW Gaming XLR/USB Microphone Kit Streaming Dynamic Mic Global Recycled Standard Global Rec",
+    "categorie": "Accessoires",
+    "badge": "Promo en cours",
+    "note": null,
+    "image": "/images/deals/products/B0CB5HJXBM.webp",
+    "stars": 4.5,
+    "avis": 6508
+  },
+  {
+    "asin": "B0C74G9RLH",
+    "nom": "FIFINE AmpliGame AM8W XLR/USB Gaming Microphone for Streaming Podcasting",
+    "categorie": "Accessoires",
+    "badge": "Promo en cours",
+    "note": null,
+    "image": "/images/deals/products/B0C74G9RLH.webp",
+    "stars": 4.5,
+    "avis": 12892
+  },
+  {
+    "asin": "B0DLGBGH3R",
+    "nom": "FIFINE AmpliTank K688CTW Dynamic Microphone with Boom Arm, XLR/USB Mic",
+    "categorie": "Accessoires",
+    "badge": "Promo en cours",
+    "note": null,
+    "image": "/images/deals/products/B0DLGBGH3R.webp",
+    "stars": 4.6,
+    "avis": 304
   }
 ]
