@@ -312,7 +312,9 @@
   {
     "keyword": "Elgato 4K X vs AVerMedia Live Gamer Ultra pour capture",
     "type": "vs",
-    "status": "pending"
+    "status": "done",
+    "vs_extra": "FORMAT DUEL OBLIGATOIRE : tableau comparatif point par point dès l'intro, sections 'X gagne si...' / 'Y gagne si...', verdict sans compromis final ('lequel acheter selon votre budget').",
+    "slug": "elgato-4k-x-vs-avermedia-live-gamer-ultra"
   },
   {
     "keyword": "Elgato Wave Mic Arm LP vs Rode PSA1+ bras micro",
