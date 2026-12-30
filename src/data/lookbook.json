@@ -427,5 +427,38 @@
       }
     ],
     "publishedAt": "2026-12-23T15:23:22.616293+00:00"
+  },
+  {
+    "id": "cabine-de-voilier-classique-teck-verni-toile-ecrue-et-cuivre-patine-2026-12-30",
+    "titre": "Cabine de voilier classique : teck verni, toile écrue et cuivre patiné",
+    "description": "Un bureau de stream pensé comme la cabine d'un voilier de croisière : teck verni à la teinte miel, panneaux de bois cintrés et petites poignées de laiton. Le plan de travail accueille un sous-main de toile écrue matelassée, une lampe-fanal en cuivre patiné et des cordages fins utilisés comme butées décoratives. Au mur, un hublot rond cerclé de cuiv",
+    "image": "/images/lookbook/cabine-de-voilier-classique-teck-verni-toile-ecrue-et-cuivre-patine-2026-12-30.webp",
+    "produits": [
+      {
+        "nom": "Nautical-Mart Aviator Spitfire 4 Drawer Chest Aluminum Mid Century Modern Classic Home Furniture End Table (42 Inches)",
+        "asin": "B09W9PXJBB",
+        "verifiedAt": "2026-12-30T15:42:00.105342+00:00",
+        "sourceUrl": "https://www.amazon.fr/dp/B09W9PXJBB"
+      },
+      {
+        "nom": "Ship Wheel Table Lamp, 19 Inch Nautical Lamp with Anchor Shade",
+        "asin": "B008NEOL0K",
+        "verifiedAt": "2026-12-30T15:42:00.105342+00:00",
+        "sourceUrl": "https://www.amazon.fr/dp/B008NEOL0K"
+      },
+      {
+        "nom": "Chaise Lounge Chair Indoor with Storage,Adjustable Backrest,Beige White",
+        "asin": "B0GFTZ9GWY",
+        "verifiedAt": "2026-12-30T15:42:00.105342+00:00",
+        "sourceUrl": "https://www.amazon.fr/dp/B0GFTZ9GWY"
+      },
+      {
+        "nom": "Aqur2020 Round Wall Art Decor, Gold Floating Circles Crinkle Abstract Geometric Iron Wall Art Metal Decor",
+        "asin": "B0CB6ZK8GN",
+        "verifiedAt": "2026-12-30T15:42:00.105342+00:00",
+        "sourceUrl": "https://www.amazon.fr/dp/B0CB6ZK8GN"
+      }
+    ],
+    "publishedAt": "2026-12-30T15:42:00.105342+00:00"
   }
 ]
