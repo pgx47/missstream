@@ -319,7 +319,9 @@
   {
     "keyword": "Elgato Wave Mic Arm LP vs Rode PSA1+ bras micro",
     "type": "vs",
-    "status": "pending"
+    "status": "done",
+    "vs_extra": "FORMAT DUEL OBLIGATOIRE : tableau comparatif point par point dès l'intro, sections 'X gagne si...' / 'Y gagne si...', verdict sans compromis final ('lequel acheter selon votre budget').",
+    "slug": "elgato-wave-mic-arm-lp-vs-rode-psa1-plus-bras-micro"
   },
   {
     "keyword": "carte capture PCIe vs boîtier USB externe pour streamer",
